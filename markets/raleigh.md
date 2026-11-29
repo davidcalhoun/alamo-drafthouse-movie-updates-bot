@@ -1,6 +1,11 @@
 # raleigh
 
 ## Movie updates
+### Sun 11/29 6:57pm
+
+* New screenings: 
+    * [Werwulf Moonlight Screening Mandatory Bundle](https://drafthouse.com/raleigh/show/werwulf-moonlight-screening-mandatory-bundle): Thu 12/24 (6:00pm)
+
 ### Sat 11/28 7:26pm
 * New movies: Child's Play 1988
 
