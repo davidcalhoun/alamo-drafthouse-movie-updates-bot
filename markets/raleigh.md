@@ -1,6 +1,12 @@
 # raleigh
 
 ## Movie updates
+### Sat 11/28 7:26pm
+* New movies: Child's Play 1988
+
+* New screenings: 
+    * [Terror Tuesday Childs Play 1988 On 35mm](https://drafthouse.com/raleigh/show/terror-tuesday-childs-play-1988-on-35mm): Tue 12/1 (9:00pm)
+
 ### Sat 11/28 5:10am
 * New movies: Spider-Man "Brand New" Brand New Day, This Symphony May Contain Hope.
 
