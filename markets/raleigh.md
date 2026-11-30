@@ -1,6 +1,16 @@
 # raleigh
 
 ## Movie updates
+### Mon 11/30 4:12pm
+* New movies: Jumanji: Open World, The Odyssey
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Thu 12/24 (7:30am, 6:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Thu 12/24 (2:20pm)
+
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Thu 12/24 (11:15am), Fri 12/25 (8:00am, 11:05am, 2:15pm, 2:30pm, 6:00pm, 9:15pm), Sat 12/26 (7:00am, 8:00am, 12:00pm, 3:45pm, 7:00pm, 9:35pm), Sun 12/27 (7:00am, 8:00am, 12:00pm, 3:45pm, 7:00pm, 9:35pm), Mon 12/28 (11:00am, 2:15pm, 2:45pm, 6:00pm, 9:15pm), Tue 12/29 (11:00am, 2:15pm, 2:45pm, 6:00pm, 9:15pm), Wed 12/30 (11:00am, 2:15pm, 2:45pm, 6:00pm, 9:15pm)
+
 ### Sun 11/29 6:57pm
 
 * New screenings: 
