@@ -1,6 +1,44 @@
 # raleigh
 
 ## Movie updates
+### Tue 12/1 5:39am
+* New movies: I Play Rocky, The Polar Express, Elf, National Lampoon's Christmas Vacation
+
+* New screenings: 
+    * [Batman Returns](https://drafthouse.com/raleigh/show/batman-returns): Thu 12/3 (4:15pm)
+
+    * [Behemoth](https://drafthouse.com/raleigh/show/behemoth): Mon 12/7 (1:00pm, 4:15pm, 7:30pm, 10:45pm), Tue 12/8 (1:00pm, 4:15pm, 7:30pm, 10:45pm), Wed 12/9 (1:00pm, 4:15pm, 7:30pm, 10:45pm)
+
+    * [Club Kid](https://drafthouse.com/raleigh/show/club-kid): Thu 12/3 (11:30am, 1:00pm), Fri 12/4 (12:00pm)
+
+    * [Ebenezer](https://drafthouse.com/raleigh/show/ebenezer): Thu 12/3 (12:00pm, 3:15pm, 6:15pm, 9:15pm), Fri 12/4 (12:00pm, 3:30pm, 7:00pm, 10:00pm), Sat 12/5 (12:30pm, 3:45pm, 7:00pm, 10:00pm), Sun 12/6 (12:30pm, 3:45pm, 7:00pm, 10:00pm), Mon 12/7 (12:30pm, 3:45pm, 7:00pm, 10:00pm), Tue 12/8 (12:30pm, 3:45pm, 7:00pm, 10:00pm), Wed 12/9 (12:30pm, 3:45pm, 7:00pm, 10:00pm)
+
+    * [Elf](https://drafthouse.com/raleigh/show/elf): Thu 12/3 (11:00am), Fri 12/4 (1:00pm), Sat 12/5 (5:00pm, 10:15pm)
+
+    * [Elsinore](https://drafthouse.com/raleigh/show/elsinore): Thu 12/3 (3:00pm), Fri 12/4 (11:30am, 2:30pm), Sat 12/5 (12:00pm, 3:15pm), Sun 12/6 (1:00pm, 3:15pm), Mon 12/7 (1:00pm, 3:15pm, 6:15pm, 9:15pm), Tue 12/8 (1:00pm, 3:15pm, 6:15pm, 9:15pm), Wed 12/9 (1:00pm, 4:00pm, 6:15pm, 10:15pm)
+
+    * [Focker In Law](https://drafthouse.com/raleigh/show/focker-in-law): Thu 12/3 (1:00pm, 4:00pm, 7:00pm, 10:30pm), Fri 12/4 (11:00am, 2:45pm, 6:00pm, 9:00pm), Sat 12/5 (11:30am, 2:30pm, 6:00pm, 9:00pm), Sun 12/6 (12:30pm, 3:45pm, 6:15pm, 9:15pm), Mon 12/7 (11:00am, 2:15pm, 6:15pm, 9:15pm), Tue 12/8 (11:00am, 2:15pm, 6:15pm, 9:15pm), Wed 12/9 (11:00am, 2:15pm, 6:15pm, 9:15pm)
+
+    * [Godzilla Minus Zero](https://drafthouse.com/raleigh/show/godzilla-minus-zero): Thu 12/3 (10:30pm)
+
+    * [Hexed](https://drafthouse.com/raleigh/show/hexed): Thu 12/3 (11:00am, 2:30pm, 6:00pm, 9:00pm), Fri 12/4 (11:30am, 2:30pm, 6:00pm, 9:00pm), Sat 12/5 (1:00pm, 3:50pm, 6:45pm, 9:45pm), Sun 12/6 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Mon 12/7 (11:30am, 2:30pm, 6:00pm, 9:00pm), Tue 12/8 (11:30am, 2:30pm, 6:00pm, 9:00pm), Wed 12/9 (11:30am, 2:30pm, 6:00pm, 9:00pm)
+
+    * [I Play Rocky](https://drafthouse.com/raleigh/show/i-play-rocky): Thu 12/3 (12:30pm, 3:45pm, 7:15pm, 10:30pm), Fri 12/4 (12:30pm, 3:45pm, 7:15pm, 10:30pm), Sat 12/5 (12:30pm, 3:45pm, 7:15pm, 10:30pm), Sun 12/6 (1:25pm, 4:35pm, 6:45pm, 10:15pm), Mon 12/7 (12:00pm, 3:30pm, 6:45pm, 10:15pm), Tue 12/8 (12:00pm, 3:30pm, 6:45pm, 10:15pm), Wed 12/9 (12:30pm, 3:45pm, 7:00pm, 10:15pm)
+
+    * [National Lampoons Christmas Vacation](https://drafthouse.com/raleigh/show/national-lampoons-christmas-vacation): Thu 12/3 (11:30am), Mon 12/7 (12:30pm), Tue 12/8 (12:30pm), Wed 12/9 (12:00pm)
+
+    * [Paper Tiger](https://drafthouse.com/raleigh/show/paper-tiger): Thu 12/3 (1:30pm, 4:45pm, 7:45pm, 10:45pm), Fri 12/4 (7:45pm, 10:45pm), Sat 12/5 (7:45pm, 10:45pm), Sun 12/6 (7:45pm, 10:45pm), Mon 12/7 (1:30pm, 4:45pm, 7:45pm, 10:45pm), Tue 12/8 (1:30pm, 4:45pm, 7:45pm, 10:45pm), Wed 12/9 (1:30pm, 4:45pm)
+
+    * [Special Event The Departed 20th Anniversary](https://drafthouse.com/raleigh/show/special-event-the-departed-20th-anniversary): Sun 12/6 (10:30pm)
+
+    * [Spider Man Brand New Brand New Day](https://drafthouse.com/raleigh/show/spider-man-brand-new-brand-new-day): Mon 12/7 (7:15pm), Tue 12/8 (7:15pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/raleigh/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/3 (12:00pm, 12:25pm, 2:00pm, 2:35pm, 6:30pm, 9:00pm, 10:00pm), Fri 12/4 (11:00am, 2:00pm, 2:45pm, 4:00pm, 5:30pm, 6:30pm, 9:30pm, 10:30pm), Sat 12/5 (11:00am, 1:30pm, 2:15pm, 2:45pm, 6:00pm, 6:35pm, 8:30pm, 10:30pm), Sun 12/6 (11:00am, 11:30am, 2:00pm, 2:45pm, 6:00pm, 6:30pm, 9:45pm), Mon 12/7 (11:00am, 3:00pm, 6:00pm, 9:45pm), Tue 12/8 (11:00am, 3:00pm, 6:00pm, 9:45pm), Wed 12/9 (12:00pm, 2:00pm, 4:00pm, 7:45pm, 8:00pm, 9:15pm)
+
+    * [The Polar Express](https://drafthouse.com/raleigh/show/the-polar-express): Sat 12/5 (11:30am), Mon 12/7 (11:30am, 4:15pm), Tue 12/8 (11:30am, 4:15pm), Wed 12/9 (11:30am)
+
+    * [Violent Night 2](https://drafthouse.com/raleigh/show/violent-night-2): Thu 12/3 (4:00pm), Fri 12/4 (12:30pm, 3:30pm), Sat 12/5 (1:30pm, 5:30pm), Sun 12/6 (11:30am, 3:00pm), Mon 12/7 (12:00pm, 3:00pm, 7:00pm, 10:00pm), Tue 12/8 (12:00pm, 3:00pm, 7:00pm, 10:00pm), Wed 12/9 (11:00am, 3:00pm, 7:15pm, 9:45pm)
+
 ### Mon 11/30 4:12pm
 * New movies: Jumanji: Open World, The Odyssey
 
