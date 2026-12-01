@@ -1,6 +1,16 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/1 3:34pm
+* New movies: Game, Blue Ruin, Green Room, Murder Party
+
+* New screenings: 
+    * [Blue Ruin](https://drafthouse.com/los-angeles/show/blue-ruin): Fri 1/15 (9:30pm)
+
+    * [Green Room](https://drafthouse.com/los-angeles/show/green-room): Fri 1/22 (9:30pm)
+
+    * [Murder Party](https://drafthouse.com/los-angeles/show/murder-party): Fri 1/8 (9:30pm)
+
 ### Mon 11/30 8:31pm
 * New movies: Minotaur, Jumanji: Open World, Josephine
 
