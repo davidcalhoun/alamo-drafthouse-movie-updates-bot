@@ -1,6 +1,50 @@
 # los-angeles
 
 ## Movie updates
+### Mon 11/30 8:31pm
+* New movies: Minotaur, Jumanji: Open World, Josephine
+
+* New screenings: 
+    * [Behemoth](https://drafthouse.com/los-angeles/show/behemoth): Thu 12/3 (9:20pm), Fri 12/4 (12:00pm, 10:00pm), Sat 12/5 (12:00pm, 10:00pm), Sun 12/6 (12:00pm, 10:00pm), Mon 12/7 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Tue 12/8 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Wed 12/9 (12:00pm, 3:20pm, 6:40pm, 10:00pm)
+
+    * [Bitter Christmas](https://drafthouse.com/los-angeles/show/bitter-christmas): Thu 12/3 (1:00pm, 4:00pm, 10:00pm), Fri 12/4 (12:50pm, 10:10pm), Sat 12/5 (12:50pm), Sun 12/6 (9:50pm), Mon 12/7 (12:50pm), Tue 12/8 (12:50pm), Wed 12/9 (12:50pm, 10:10pm)
+
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Thu 12/3 (12:15pm, 3:30pm, 6:45pm, 10:00pm), Fri 12/4 (12:30pm, 3:45pm, 6:30pm, 9:40pm), Sat 12/5 (12:15pm, 3:30pm, 6:45pm, 10:00pm), Sun 12/6 (12:45pm, 7:10pm, 9:40pm), Mon 12/7 (11:45am, 3:00pm, 6:15pm, 9:40pm), Tue 12/8 (11:45am, 3:00pm, 6:15pm, 9:40pm), Wed 12/9 (12:10pm, 3:20pm, 10:15pm)
+
+    * [Elf](https://drafthouse.com/los-angeles/show/elf): Sat 12/5 (3:00pm), Sun 12/6 (11:25am)
+
+    * [Elsinore](https://drafthouse.com/los-angeles/show/elsinore): Thu 12/3 (12:15pm, 3:15pm, 6:15pm), Fri 12/4 (12:00pm, 3:00pm, 6:00pm, 10:15pm), Sat 12/5 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Sun 12/6 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Mon 12/7 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Tue 12/8 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Wed 12/9 (1:15pm, 4:15pm, 7:15pm, 10:15pm)
+
+    * [Focker In Law](https://drafthouse.com/los-angeles/show/focker-in-law): Thu 12/3 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Fri 12/4 (1:15pm, 4:15pm, 7:15pm, 10:30pm), Sat 12/5 (1:00pm, 4:00pm, 7:00pm, 10:00pm), Sun 12/6 (1:00pm, 4:00pm, 7:00pm, 10:00pm), Mon 12/7 (1:00pm, 4:00pm, 7:00pm, 10:00pm), Tue 12/8 (1:00pm, 4:00pm, 7:00pm, 10:00pm), Wed 12/9 (12:15pm, 3:15pm, 6:15pm, 10:30pm)
+
+    * [Game](https://drafthouse.com/los-angeles/show/game): Tue 12/8 (10:30pm)
+
+    * [Hexed](https://drafthouse.com/los-angeles/show/hexed): Thu 12/3 (12:30pm, 3:30pm, 6:30pm, 9:30pm), Fri 12/4 (12:30pm, 3:30pm, 6:30pm, 9:30pm), Sat 12/5 (12:30pm, 3:30pm, 6:30pm, 9:30pm), Sun 12/6 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Mon 12/7 (12:30pm, 3:30pm, 6:30pm, 9:30pm), Tue 12/8 (12:30pm, 3:30pm, 6:30pm, 9:30pm), Wed 12/9 (12:30pm, 3:30pm, 6:30pm, 9:30pm)
+
+    * [I Play Rocky](https://drafthouse.com/los-angeles/show/i-play-rocky): Thu 12/3 (12:15pm, 3:40pm)
+
+    * [Josephine](https://drafthouse.com/los-angeles/show/josephine): Fri 12/4 (3:50pm, 7:00pm), Sat 12/5 (3:50pm, 7:00pm), Sun 12/6 (3:30pm, 6:40pm), Mon 12/7 (3:50pm, 7:00pm), Tue 12/8 (3:50pm, 7:00pm), Wed 12/9 (3:50pm, 7:00pm)
+
+    * [Jumanji Open World](https://drafthouse.com/los-angeles/show/jumanji-open-world): Thu 12/24 (12:00pm, 3:15pm, 6:30pm), Fri 12/25 (12:15pm, 3:30pm, 6:45pm, 10:00pm), Sat 12/26 (10:15am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Sun 12/27 (10:00am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Mon 12/28 (10:00am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Tue 12/29 (9:00am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Wed 12/30 (9:00am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Thu 12/31 (9:00am, 12:15pm, 3:30pm, 6:45pm), Fri 1/1 (12:15pm, 3:30pm, 6:45pm, 10:00pm), Sat 1/2 (9:00am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Sun 1/3 (9:00am, 12:15pm, 3:30pm, 6:45pm, 10:00pm)
+
+    * [La Bola Negra](https://drafthouse.com/los-angeles/show/la-bola-negra): Thu 12/3 (11:30am)
+
+    * [Minotaur](https://drafthouse.com/los-angeles/show/minotaur): Thu 12/3 (7:00pm, 9:40pm), Fri 12/4 (11:15am, 2:45pm, 6:15pm, 9:45pm), Sat 12/5 (11:15am, 2:45pm, 6:15pm, 9:45pm), Sun 12/6 (11:15am, 2:45pm, 6:15pm, 9:45pm), Mon 12/7 (11:15am, 2:45pm, 6:15pm, 9:45pm), Tue 12/8 (11:15am, 2:45pm, 6:15pm, 9:45pm), Wed 12/9 (11:15am, 2:45pm, 6:15pm, 10:00pm)
+
+    * [Paper Tiger](https://drafthouse.com/los-angeles/show/paper-tiger): Thu 12/3 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Fri 12/4 (12:10pm), Sat 12/5 (10:10pm), Sun 12/6 (12:20pm), Mon 12/7 (10:10pm), Tue 12/8 (10:10pm), Wed 12/9 (12:10pm)
+
+    * [Special Event The Departed 20th Anniversary](https://drafthouse.com/los-angeles/show/special-event-the-departed-20th-anniversary): Sat 12/5 (5:50pm), Mon 12/7 (12:00pm), Tue 12/8 (12:15pm)
+
+    * [Spider Man Brand New Brand New Day](https://drafthouse.com/los-angeles/show/spider-man-brand-new-brand-new-day): Mon 12/7 (2:20pm, 6:00pm), Tue 12/8 (2:20pm, 6:00pm), Wed 12/9 (3:20pm, 9:45pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/los-angeles/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/3 (11:45am, 3:45pm, 7:45pm, 9:15pm), Fri 12/4 (11:00am, 2:50pm, 6:40pm, 9:00pm), Sat 12/5 (11:30am, 3:30pm, 7:30pm, 9:30pm), Sun 12/6 (11:30am, 3:30pm, 7:30pm, 9:00pm), Mon 12/7 (11:30am, 3:30pm, 7:30pm, 9:25pm), Tue 12/8 (11:30am, 3:30pm, 7:30pm, 9:25pm), Wed 12/9 (11:30am, 3:30pm, 6:00pm, 9:15pm)
+
+    * [Violent Night 2](https://drafthouse.com/los-angeles/show/violent-night-2): Fri 12/4 (1:15pm), Sat 12/5 (1:15pm), Sun 12/6 (1:15pm), Mon 12/7 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Tue 12/8 (1:15pm, 4:15pm, 7:15pm, 10:15pm), Wed 12/9 (12:35pm, 3:40pm, 6:45pm, 9:50pm)
+
+    * [Wild Horse Nine](https://drafthouse.com/los-angeles/show/wild-horse-nine): Thu 12/3 (3:15pm, 10:30pm), Fri 12/4 (3:20pm), Sat 12/5 (9:40pm), Sun 12/6 (10:20pm), Mon 12/7 (3:45pm), Tue 12/8 (4:00pm), Wed 12/9 (10:00pm)
+
+    * [You Can See Everything](https://drafthouse.com/los-angeles/show/you-can-see-everything): Thu 12/3 (12:00pm), Fri 12/4 (12:15pm), Sat 12/5 (12:00pm), Sun 12/6 (12:00pm), Mon 12/7 (12:00pm), Tue 12/8 (12:00pm), Wed 12/9 (12:00pm)
+
 ### Fri 11/27 2:32pm
 * New movies: Spider-Man "Brand New" Brand New Day
 
