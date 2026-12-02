@@ -1,6 +1,16 @@
 # raleigh
 
 ## Movie updates
+### Wed 12/2 3:45am
+* New movies: Game, Blue Ruin, Green Room, Murder Party
+
+* New screenings: 
+    * [Blue Ruin](https://drafthouse.com/raleigh/show/blue-ruin): Fri 1/15 (9:30pm)
+
+    * [Green Room](https://drafthouse.com/raleigh/show/green-room): Fri 1/22 (9:30pm)
+
+    * [Murder Party](https://drafthouse.com/raleigh/show/murder-party): Fri 1/8 (9:30pm)
+
 ### Tue 12/1 5:39am
 * New movies: I Play Rocky, The Polar Express, Elf, National Lampoon's Christmas Vacation
 
