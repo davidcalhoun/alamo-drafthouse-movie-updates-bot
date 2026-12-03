@@ -1,6 +1,14 @@
 # raleigh
 
 ## Movie updates
+### Thu 12/3 6:17am
+* New movies: Rex: A Dinosaur's Story
+
+* New screenings: 
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Thu 12/24 (6:00pm)
+
+    * [Rex A Dinosaurs Story](https://drafthouse.com/raleigh/show/rex-a-dinosaurs-story): Thu 12/17 (9:30pm)
+
 ### Wed 12/2 3:45am
 * New movies: Game, Blue Ruin, Green Room, Murder Party
 
