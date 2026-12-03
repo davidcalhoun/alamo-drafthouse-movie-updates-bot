@@ -1,6 +1,15 @@
 # los-angeles
 
 ## Movie updates
+### Thu 12/3 12:54pm
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Thu 12/17 (4:00pm, 7:45pm, 10:30pm), Fri 12/18 (9:00am, 12:50pm, 4:40pm, 8:30pm), Sat 12/19 (9:00am, 12:50pm, 4:40pm, 8:30pm, 10:00pm), Sun 12/20 (9:00am, 12:50pm, 4:40pm, 8:30pm), Mon 12/21 (10:00am, 1:50pm, 5:40pm, 9:30pm), Tue 12/22 (10:00am, 1:50pm, 5:40pm, 9:30pm), Wed 12/23 (10:00am, 1:50pm, 5:40pm, 9:30pm)
+
+    * [Jumanji Open World](https://drafthouse.com/los-angeles/show/jumanji-open-world): Fri 12/25 (10:15am)
+
+    * [Werwulf](https://drafthouse.com/los-angeles/show/werwulf): Fri 12/25 (11:30am, 2:45pm, 6:00pm, 9:15pm), Sat 12/26 (11:30am, 2:45pm, 6:00pm, 9:15pm), Sun 12/27 (11:30am, 2:45pm, 6:00pm, 9:15pm)
+
 ### Tue 12/1 3:34pm
 * New movies: Game, Blue Ruin, Green Room, Murder Party
 
