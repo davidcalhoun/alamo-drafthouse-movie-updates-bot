@@ -1,6 +1,12 @@
 # raleigh
 
 ## Movie updates
+### Fri 12/4 2:45am
+* New movies: The Angry Birds Movie 3
+
+* New screenings: 
+    * [The Angry Birds Movie 3](https://drafthouse.com/raleigh/show/the-angry-birds-movie-3): Tue 12/22 (12:30pm, 3:15pm, 6:30pm, 9:30pm), Wed 12/23 (9:30am, 12:30pm, 3:30pm, 6:30pm, 9:30pm), Thu 12/24 (6:30pm), Fri 12/25 (9:00am, 11:45am, 3:15pm, 6:30pm), Sat 12/26 (9:30am, 12:15pm, 3:00pm, 6:00pm), Sun 12/27 (9:30am, 12:15pm, 3:00pm, 6:00pm), Mon 12/28 (10:00am, 1:00pm, 3:45pm, 6:30pm), Tue 12/29 (10:00am, 1:00pm, 3:45pm, 6:30pm), Wed 12/30 (10:00am, 1:00pm, 3:45pm, 6:45pm)
+
 ### Thu 12/3 6:17am
 * New movies: Rex: A Dinosaur's Story
 
