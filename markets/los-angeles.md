@@ -1,6 +1,12 @@
 # los-angeles
 
 ## Movie updates
+### Fri 12/4 11:38am
+* New movies: The Green Knight
+
+* New screenings: 
+    * [A24 X Alamo Cinema Club Mandatory Bundle The Green Knight](https://drafthouse.com/los-angeles/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight): Sun 1/24 (3:00pm)
+
 ### Thu 12/3 12:54pm
 
 * New screenings: 
