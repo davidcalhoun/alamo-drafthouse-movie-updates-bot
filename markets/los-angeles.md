@@ -1,6 +1,60 @@
 # los-angeles
 
 ## Movie updates
+### Mon 12/7 3:40pm
+* New movies: Godzilla Minus Zero/Minus Color, Project Hail Mary, Dune 2021, Dune: Part Two
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Thu 12/17 (2:30pm, 2:45pm, 4:45pm, 6:30pm, 8:30pm)
+
+    * [Behemoth](https://drafthouse.com/los-angeles/show/behemoth): Thu 12/10 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Fri 12/11 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Sat 12/12 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Sun 12/13 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Mon 12/14 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Tue 12/15 (12:00pm, 3:20pm, 6:40pm, 10:00pm), Wed 12/16 (12:00pm, 3:20pm, 6:40pm, 10:00pm)
+
+    * [Bitter Christmas](https://drafthouse.com/los-angeles/show/bitter-christmas): Thu 12/10 (10:00pm)
+
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Thu 12/10 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Fri 12/11 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Sat 12/12 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Sun 12/13 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Mon 12/14 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Tue 12/15 (12:30pm, 3:40pm, 6:50pm, 10:00pm), Wed 12/16 (12:30pm, 3:40pm, 6:50pm, 10:00pm)
+
+    * [Dune 2021](https://drafthouse.com/los-angeles/show/dune-2021): Fri 12/11 (11:15am), Sat 12/12 (11:30am), Sun 12/13 (3:15pm), Mon 12/14 (4:00pm), Tue 12/15 (4:00pm), Wed 12/16 (4:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/los-angeles/show/dune-part-three): Thu 12/17 (5:00pm, 6:15pm, 8:35pm, 10:00pm)
+
+    * [Dune Part Two](https://drafthouse.com/los-angeles/show/dune-part-two): Fri 12/11 (3:00pm), Sat 12/12 (3:15pm), Sun 12/13 (7:00pm), Mon 12/14 (7:45pm), Tue 12/15 (7:45pm), Wed 12/16 (7:45pm)
+
+    * [Elf](https://drafthouse.com/los-angeles/show/elf): Mon 12/14 (12:00pm)
+
+    * [Elsinore](https://drafthouse.com/los-angeles/show/elsinore): Thu 12/10 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Fri 12/11 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Sat 12/12 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Sun 12/13 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Mon 12/14 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Tue 12/15 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Wed 12/16 (12:00pm, 3:00pm, 6:00pm, 9:00pm)
+
+    * [Focker In Law](https://drafthouse.com/los-angeles/show/focker-in-law): Thu 12/10 (11:00am, 1:50pm, 4:40pm, 7:30pm, 10:20pm), Fri 12/11 (12:45pm, 7:30pm, 10:20pm), Sat 12/12 (11:00am, 1:50pm, 4:40pm, 7:30pm, 10:20pm), Sun 12/13 (11:00am, 1:50pm, 4:40pm, 7:30pm, 10:20pm), Mon 12/14 (11:00am, 1:50pm, 4:40pm, 7:30pm, 10:20pm), Tue 12/15 (11:00am, 1:50pm, 4:40pm, 7:30pm, 10:20pm), Wed 12/16 (11:00am, 1:50pm, 4:40pm, 7:30pm, 10:20pm)
+
+    * [Godzilla Minus Zero Minus Color](https://drafthouse.com/los-angeles/show/godzilla-minus-zero-minus-color): Fri 12/11 (2:50pm, 6:15pm, 9:40pm), Sat 12/12 (2:50pm, 6:15pm, 9:40pm), Sun 12/13 (2:50pm, 6:15pm, 9:40pm), Mon 12/14 (2:50pm, 6:15pm, 9:40pm), Tue 12/15 (2:50pm, 6:15pm, 9:40pm), Wed 12/16 (2:50pm, 6:15pm, 9:40pm)
+
+    * [Hexed](https://drafthouse.com/los-angeles/show/hexed): Thu 12/10 (1:00pm, 4:00pm)
+
+    * [Josephine](https://drafthouse.com/los-angeles/show/josephine): Thu 12/10 (11:40am, 2:50pm, 6:00pm), Fri 12/11 (11:40am, 6:00pm), Sat 12/12 (11:40am, 6:00pm), Sun 12/13 (11:40am, 6:00pm), Mon 12/14 (11:40am, 10:00pm), Tue 12/15 (11:40am, 10:00pm), Wed 12/16 (11:40am, 10:10pm)
+
+    * [Minotaur](https://drafthouse.com/los-angeles/show/minotaur): Thu 12/10 (11:20am, 2:50pm, 6:20pm, 9:50pm), Fri 12/11 (11:20am, 6:20pm, 9:50pm), Sat 12/12 (11:20am, 6:20pm, 9:50pm), Sun 12/13 (11:20am, 6:20pm, 9:50pm), Mon 12/14 (11:20am, 6:20pm, 9:50pm), Tue 12/15 (11:20am, 6:20pm, 9:50pm), Wed 12/16 (11:20am, 6:20pm, 9:50pm)
+
+    * [Paper Tiger](https://drafthouse.com/los-angeles/show/paper-tiger): Thu 12/10 (11:00am)
+
+    * [Project Hail Mary](https://drafthouse.com/los-angeles/show/project-hail-mary): Thu 12/10 (2:10pm), Fri 12/11 (11:00am), Sat 12/12 (7:15pm), Sun 12/13 (11:25am), Mon 12/14 (12:10pm), Tue 12/15 (12:10pm), Wed 12/16 (12:10pm)
+
+    * [Queer Film Theory 101 Eyes Wide Shut](https://drafthouse.com/los-angeles/show/queer-film-theory-101-eyes-wide-shut): Mon 12/14 (2:45pm), Tue 12/15 (11:00am), Wed 12/16 (3:00pm)
+
+    * [Red Snow](https://drafthouse.com/los-angeles/show/red-snow): Mon 12/14 (10:20pm), Tue 12/15 (10:30pm)
+
+    * [Sad Girl Cinema Club Little Women 2019](https://drafthouse.com/los-angeles/show/sad-girl-cinema-club-little-women-2019): Sun 12/13 (11:15am), Tue 12/15 (2:50pm), Wed 12/16 (11:30am)
+
+    * [Special Event The Holiday 20th Anniversary](https://drafthouse.com/los-angeles/show/special-event-the-holiday-20th-anniversary): Fri 12/11 (2:50pm), Sat 12/12 (2:50pm), Sun 12/13 (2:50pm), Mon 12/14 (11:30am, 2:50pm), Tue 12/15 (12:00pm, 2:50pm), Wed 12/16 (12:00pm, 2:50pm)
+
+    * [Spider Man Brand New Brand New Day](https://drafthouse.com/los-angeles/show/spider-man-brand-new-brand-new-day): Thu 12/10 (9:10pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/los-angeles/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/10 (12:00pm, 3:50pm, 7:40pm, 9:10pm), Fri 12/11 (12:00pm, 3:50pm, 7:40pm, 9:10pm), Sat 12/12 (12:00pm, 3:50pm, 7:40pm, 9:10pm), Sun 12/13 (12:00pm, 3:50pm, 7:40pm, 9:10pm), Mon 12/14 (12:00pm, 3:50pm, 7:40pm, 9:10pm), Tue 12/15 (12:00pm, 3:50pm, 7:40pm, 9:10pm), Wed 12/16 (12:00pm, 3:50pm, 7:40pm, 9:10pm)
+
+    * [The Odyssey](https://drafthouse.com/los-angeles/show/the-odyssey): Mon 12/14 (3:00pm), Tue 12/15 (3:30pm), Wed 12/16 (3:30pm)
+
+    * [Violent Night 2](https://drafthouse.com/los-angeles/show/violent-night-2): Thu 12/10 (1:00pm, 4:05pm, 7:10pm, 10:15pm), Fri 12/11 (1:00pm, 4:05pm, 7:10pm, 10:15pm), Sat 12/12 (1:00pm, 4:05pm, 7:10pm, 10:15pm), Sun 12/13 (1:00pm, 4:05pm, 7:10pm, 10:15pm), Mon 12/14 (1:00pm, 4:05pm, 7:10pm, 10:15pm), Tue 12/15 (1:00pm, 4:05pm, 7:10pm, 10:15pm), Wed 12/16 (1:00pm, 4:05pm, 7:10pm, 10:15pm)
+
+    * [Wild Horse Nine](https://drafthouse.com/los-angeles/show/wild-horse-nine): Thu 12/10 (10:15pm)
+
 ### Fri 12/4 11:38am
 * New movies: The Green Knight
 
