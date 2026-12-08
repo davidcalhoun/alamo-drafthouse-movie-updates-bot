@@ -1,6 +1,24 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/8 2:15pm
+* New movies: The Holiday 20th Anniversary, The Spiral, Cameron Winter at Carnegie Hall, Mr. Irrelevant, Always Lalisa
+
+* New screenings: 
+    * [Cameron Winter At Carnegie Hall](https://drafthouse.com/los-angeles/show/cameron-winter-at-carnegie-hall): Thu 1/28 (6:30pm, 9:00pm), Fri 1/29 (11:00am, 1:30pm, 4:00pm, 6:30pm, 9:00pm), Sat 1/30 (11:00am, 1:30pm, 4:00pm, 6:30pm, 9:00pm), Sun 1/31 (11:00am, 1:30pm, 4:00pm, 6:30pm, 9:00pm), Mon 2/1 (11:00am, 1:30pm, 4:00pm, 6:30pm, 9:00pm), Tue 2/2 (11:00am, 1:30pm, 4:00pm, 6:30pm, 9:00pm), Wed 2/3 (11:00am, 1:30pm, 4:00pm, 6:30pm, 9:00pm)
+
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Wed 12/16 (6:50pm, 10:00pm)
+
+    * [Fan Event Always Lalisa Fan Encore Party Screening](https://drafthouse.com/los-angeles/show/fan-event-always-lalisa-fan-encore-party-screening): Tue 12/29 (7:00pm)
+
+    * [Jumanji Open World](https://drafthouse.com/los-angeles/show/jumanji-open-world): Fri 1/1 (10:30am)
+
+    * [Mr Irrelevant](https://drafthouse.com/los-angeles/show/mr-irrelevant): Thu 12/24 (12:40pm, 4:00pm, 7:20pm), Fri 12/25 (11:30am, 2:50pm, 6:10pm, 10:00pm), Sat 12/26 (11:30am, 2:50pm, 6:10pm, 10:00pm), Sun 12/27 (11:30am, 2:50pm, 6:10pm, 10:00pm), Mon 12/28 (11:30am, 2:50pm, 6:10pm, 9:50pm), Tue 12/29 (11:30am, 2:50pm, 6:10pm, 10:00pm), Wed 12/30 (11:30am, 2:50pm, 6:10pm, 9:45pm)
+
+    * [Special Event Megalopolis New Years Day Celebration](https://drafthouse.com/los-angeles/show/special-event-megalopolis-new-years-day-celebration): Fri 1/1 (12:00pm)
+
+    * [The Spiral](https://drafthouse.com/los-angeles/show/the-spiral): Thu 12/10 (11:45am, 2:50pm, 6:00pm), Fri 12/11 (2:50pm, 3:35pm, 6:40pm, 9:45pm), Sat 12/12 (11:45am, 2:50pm, 7:45pm), Sun 12/13 (2:50pm, 6:00pm, 7:45pm, 9:10pm), Mon 12/14 (11:45am, 2:50pm, 6:00pm), Tue 12/15 (11:45am, 2:50pm, 6:00pm), Wed 12/16 (12:00pm, 3:10pm, 6:15pm)
+
 ### Mon 12/7 3:40pm
 * New movies: Godzilla Minus Zero/Minus Color, Project Hail Mary, Dune 2021, Dune: Part Two
 
