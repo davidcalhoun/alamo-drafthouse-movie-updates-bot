@@ -1,6 +1,64 @@
 # raleigh
 
 ## Movie updates
+### Mon 12/7 11:13pm
+* New movies: Godzilla Minus Zero/Minus Color, Project Hail Mary, Dune: Part Two, Dune 2021, How the Grinch Stole Christmas, The Debut
+
+* New screenings: 
+    * [Advance Screening The Debut Early Access](https://drafthouse.com/raleigh/show/advance-screening-the-debut-early-access): Sat 12/12 (7:00pm)
+
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Thu 12/24 (8:00am, 6:35pm)
+
+    * [Behemoth](https://drafthouse.com/raleigh/show/behemoth): Thu 12/10 (1:00pm, 4:15pm, 7:30pm, 10:45pm), Fri 12/11 (6:30pm, 9:45pm), Sat 12/12 (12:30pm, 4:15pm), Sun 12/13 (7:00pm, 10:15pm), Mon 12/14 (7:00pm, 10:15pm), Tue 12/15 (12:00pm, 3:30pm)
+
+    * [Dune 2021](https://drafthouse.com/raleigh/show/dune-2021): Fri 12/11 (4:45pm), Sat 12/12 (9:30pm), Sun 12/13 (12:00pm), Mon 12/14 (11:30am), Tue 12/15 (11:00am), Wed 12/16 (1:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Thu 12/24 (3:05pm)
+
+    * [Dune Part Two](https://drafthouse.com/raleigh/show/dune-part-two): Fri 12/11 (8:30pm), Sun 12/13 (4:00pm), Mon 12/14 (5:00pm), Tue 12/15 (2:45pm), Wed 12/16 (2:00pm)
+
+    * [Ebenezer](https://drafthouse.com/raleigh/show/ebenezer): Thu 12/10 (12:30pm, 3:30pm, 7:45pm, 10:45pm), Fri 12/11 (12:00pm, 3:00pm), Sat 12/12 (7:30pm, 10:30pm), Sun 12/13 (12:30pm, 3:30pm), Mon 12/14 (1:00pm, 4:00pm), Tue 12/15 (7:00pm, 10:00pm)
+
+    * [Elf](https://drafthouse.com/raleigh/show/elf): Sat 12/12 (3:30pm), Tue 12/15 (11:30am)
+
+    * [Elsinore](https://drafthouse.com/raleigh/show/elsinore): Thu 12/10 (12:30pm, 3:45pm, 7:00pm, 10:00pm), Fri 12/11 (11:30am, 2:30pm, 6:00pm, 9:15pm), Sat 12/12 (11:30am, 3:00pm, 6:00pm, 9:00pm), Sun 12/13 (12:00pm, 3:00pm, 6:30pm, 9:30pm), Mon 12/14 (12:00pm, 3:00pm, 6:15pm, 9:30pm), Tue 12/15 (11:30am, 3:00pm, 6:00pm, 9:00pm), Wed 12/16 (12:00pm, 3:15pm, 7:15pm, 10:45pm)
+
+    * [Focker In Law](https://drafthouse.com/raleigh/show/focker-in-law): Thu 12/10 (12:00pm, 3:15pm, 6:15pm, 9:15pm), Fri 12/11 (12:30pm, 4:00pm, 7:00pm, 10:00pm), Sat 12/12 (1:00pm, 4:00pm, 7:00pm, 10:00pm), Sun 12/13 (1:30pm, 4:30pm, 7:30pm, 10:45pm), Mon 12/14 (12:30pm, 4:30pm, 7:30pm, 10:45pm), Tue 12/15 (1:30pm, 4:30pm, 7:30pm, 10:30pm), Wed 12/16 (1:30pm, 4:25pm, 7:45pm, 10:30pm)
+
+    * [Godzilla Minus Zero Minus Color](https://drafthouse.com/raleigh/show/godzilla-minus-zero-minus-color): Thu 12/10 (6:00pm, 9:30pm, 10:15pm), Fri 12/11 (10:30pm), Sat 12/12 (10:30pm), Sun 12/13 (9:45pm), Mon 12/14 (10:30pm), Tue 12/15 (10:45pm)
+
+    * [Hexed](https://drafthouse.com/raleigh/show/hexed): Thu 12/10 (11:30am, 2:30pm, 6:00pm, 9:00pm), Fri 12/11 (11:25am, 3:25pm, 6:45pm, 9:00pm), Sat 12/12 (12:30pm, 3:30pm, 6:30pm, 9:30pm), Sun 12/13 (11:30am, 3:20pm, 6:15pm, 9:00pm), Mon 12/14 (12:00pm, 3:15pm, 6:15pm, 9:00pm), Tue 12/15 (12:00pm, 2:45pm, 6:15pm, 9:00pm), Wed 12/16 (11:00am, 2:15pm, 6:00pm, 9:00pm)
+
+    * [How The Grinch Stole Christmas](https://drafthouse.com/raleigh/show/how-the-grinch-stole-christmas): Sat 12/12 (11:30am), Wed 12/16 (11:30am, 11:45am)
+
+    * [I Play Rocky](https://drafthouse.com/raleigh/show/i-play-rocky): Thu 12/10 (1:00pm, 4:15pm), Fri 12/11 (12:00pm, 3:45pm, 7:00pm, 10:15pm), Sat 12/12 (12:00pm, 3:30pm, 6:45pm, 10:00pm), Sun 12/13 (12:30pm, 3:45pm, 7:00pm, 10:15pm), Mon 12/14 (11:30am, 3:00pm, 6:30pm, 9:45pm), Tue 12/15 (12:30pm, 4:00pm, 7:15pm, 10:30pm)
+
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Thu 12/24 (12:00pm)
+
+    * [National Lampoons Christmas Vacation](https://drafthouse.com/raleigh/show/national-lampoons-christmas-vacation): Thu 12/10 (11:00am)
+
+    * [Paper Tiger](https://drafthouse.com/raleigh/show/paper-tiger): Fri 12/11 (12:30pm, 1:30pm), Mon 12/14 (11:00am), Wed 12/16 (11:30am)
+
+    * [Project Hail Mary](https://drafthouse.com/raleigh/show/project-hail-mary): Fri 12/11 (10:15pm), Sat 12/12 (10:15pm), Sun 12/13 (6:00pm, 10:15pm), Mon 12/14 (11:00am), Wed 12/16 (1:00pm)
+
+    * [Queer Film Theory 101 Eyes Wide Shut](https://drafthouse.com/raleigh/show/queer-film-theory-101-eyes-wide-shut): Fri 12/11 (6:00pm), Sun 12/13 (8:00pm)
+
+    * [Sad Girl Cinema Club Little Women 2019](https://drafthouse.com/raleigh/show/sad-girl-cinema-club-little-women-2019): Sat 12/12 (5:00pm), Sun 12/13 (5:15pm), Tue 12/15 (5:00pm)
+
+    * [Special Event The Holiday 20th Anniversary](https://drafthouse.com/raleigh/show/special-event-the-holiday-20th-anniversary): Fri 12/11 (4:45pm), Mon 12/14 (2:15pm), Tue 12/15 (12:30pm)
+
+    * [Spider Man Brand New Brand New Day](https://drafthouse.com/raleigh/show/spider-man-brand-new-brand-new-day): Thu 12/10 (1:30pm, 2:00pm, 5:15pm), Fri 12/11 (1:00pm), Mon 12/14 (3:30pm)
+
+    * [The Angry Birds Movie 3](https://drafthouse.com/raleigh/show/the-angry-birds-movie-3): Fri 12/25 (9:30pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/raleigh/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/10 (11:00am, 3:00pm, 5:45pm, 6:30pm, 9:30pm, 10:15pm), Fri 12/11 (11:30am, 2:15pm, 6:30pm, 10:00pm), Sat 12/12 (11:00am, 1:00pm, 2:15pm, 6:00pm, 8:30pm, 9:45pm), Sun 12/13 (11:00am, 1:00pm, 2:15pm, 6:30pm, 9:15pm), Mon 12/14 (12:30pm, 1:00pm, 3:30pm, 6:45pm, 7:15pm, 9:15pm), Tue 12/15 (11:00am, 1:00pm, 2:15pm, 3:00pm, 7:00pm, 9:15pm), Wed 12/16 (1:30pm, 2:30pm, 5:15pm, 6:45pm, 10:15pm)
+
+    * [The Odyssey](https://drafthouse.com/raleigh/show/the-odyssey): Fri 12/11 (3:30pm), Sat 12/12 (6:15pm), Mon 12/14 (2:45pm), Tue 12/15 (4:00pm, 8:00pm), Wed 12/16 (1:50pm)
+
+    * [The Polar Express](https://drafthouse.com/raleigh/show/the-polar-express): Thu 12/10 (11:30am)
+
+    * [Violent Night 2](https://drafthouse.com/raleigh/show/violent-night-2): Thu 12/10 (12:00pm, 3:00pm, 7:00pm, 9:15pm, 10:00pm), Fri 12/11 (1:00pm, 4:15pm, 7:45pm, 10:45pm), Sat 12/12 (1:30pm, 4:30pm, 7:45pm, 10:45pm), Sun 12/13 (1:30pm, 4:45pm, 7:45pm, 10:45pm), Mon 12/14 (1:30pm, 4:30pm, 7:45pm, 10:45pm), Tue 12/15 (1:30pm, 4:30pm, 7:30pm, 10:45pm), Wed 12/16 (12:30pm, 2:35pm, 6:30pm, 9:45pm)
+
 ### Fri 12/4 11:51am
 * New movies: The Green Knight
 
