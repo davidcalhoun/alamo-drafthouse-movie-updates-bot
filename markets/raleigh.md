@@ -1,6 +1,12 @@
 # raleigh
 
 ## Movie updates
+### Tue 12/8 11:31am
+* New movies: Mr. Irrelevant
+
+* New screenings: 
+    * [Mr Irrelevant](https://drafthouse.com/raleigh/show/mr-irrelevant): Thu 12/24 (1:00pm, 4:15pm, 7:30pm), Fri 12/25 (9:30am, 1:00pm, 4:10pm, 7:20pm, 10:30pm), Sat 12/26 (9:30am, 1:00pm, 4:10pm, 7:30pm, 10:45pm), Sun 12/27 (9:30am, 1:00pm, 4:10pm, 7:30pm, 10:45pm), Mon 12/28 (11:30am, 3:00pm, 6:15pm, 9:45pm), Tue 12/29 (11:30am, 3:00pm, 6:15pm, 9:30pm), Wed 12/30 (11:30am, 3:00pm, 6:15pm, 9:45pm), Thu 12/31 (12:00pm, 3:30pm, 6:45pm)
+
 ### Mon 12/7 11:13pm
 * New movies: Godzilla Minus Zero/Minus Color, Project Hail Mary, Dune: Part Two, Dune 2021, How the Grinch Stole Christmas, The Debut
 
