@@ -1,6 +1,24 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/8 11:31pm
+* New movies: Pulse 2001, Gozu, Outrageous, THE NAPA BOYS, DIRE DUPLICITY, TERROR TUESDAY: TOURIST TRAP
+
+* New screenings: 
+    * [Dire Duplicity](https://drafthouse.com/los-angeles/show/dire-duplicity): Sat 1/2 (7:00pm)
+
+    * [Drafthouse Recommends Nirvanna The Band The Show The Movie The Commentary Track](https://drafthouse.com/los-angeles/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track): Sun 1/10 (1:00pm)
+
+    * [Terror Tuesday Pulse 2001](https://drafthouse.com/los-angeles/show/terror-tuesday-pulse-2001): Tue 1/12 (7:00pm)
+
+    * [Terror Tuesday Tourist Trap](https://drafthouse.com/los-angeles/show/terror-tuesday-tourist-trap): Tue 1/5 (10:15pm)
+
+    * [The Napa Boys](https://drafthouse.com/los-angeles/show/the-napa-boys): Sun 1/10 (4:00pm, 10:00pm)
+
+    * [Weird Wednesday Gozu](https://drafthouse.com/los-angeles/show/weird-wednesday-gozu): Wed 1/6 (8:45pm)
+
+    * [Weird Wednesday Outrageous](https://drafthouse.com/los-angeles/show/weird-wednesday-outrageous): Wed 1/13 (9:30pm)
+
 ### Tue 12/8 2:15pm
 * New movies: The Holiday 20th Anniversary, The Spiral, Cameron Winter at Carnegie Hall, Mr. Irrelevant, Always Lalisa
 
