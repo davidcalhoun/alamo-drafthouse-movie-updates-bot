@@ -1,6 +1,12 @@
 # raleigh
 
 ## Movie updates
+### Wed 12/9 11:22am
+* New movies: The Debut
+
+* New screenings: 
+    * [The Debut](https://drafthouse.com/raleigh/show/the-debut): Thu 12/24 (1:30pm, 4:30pm, 7:30pm), Fri 12/25 (9:00am, 12:00pm, 3:15pm, 6:15pm, 9:15pm), Sat 12/26 (9:00am, 1:00pm, 4:15pm, 7:45pm, 10:45pm), Sun 12/27 (9:00am, 1:00pm, 4:15pm, 7:45pm, 10:45pm), Mon 12/28 (12:00pm, 3:45pm, 7:15pm, 10:30pm), Tue 12/29 (12:00pm, 3:45pm, 7:15pm, 10:30pm), Wed 12/30 (12:00pm, 3:45pm, 7:15pm, 10:30pm), Thu 12/31 (12:30pm, 4:00pm, 7:15pm), Fri 1/1 (12:30pm, 4:00pm, 7:15pm, 10:15pm), Sat 1/2 (12:30pm, 4:00pm, 7:15pm, 10:15pm), Sun 1/3 (12:30pm, 4:00pm, 7:15pm, 10:15pm)
+
 ### Tue 12/8 9:27pm
 * New movies: The Holiday 20th Anniversary, The Spiral
 
