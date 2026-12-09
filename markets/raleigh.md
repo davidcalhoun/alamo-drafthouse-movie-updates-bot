@@ -1,6 +1,20 @@
 # raleigh
 
 ## Movie updates
+### Tue 12/8 9:27pm
+* New movies: The Holiday 20th Anniversary, The Spiral
+
+* New screenings: 
+    * [Advance Screening Dune Part Three Hdr By Barco Insider Screening](https://drafthouse.com/raleigh/show/advance-screening-dune-part-three-hdr-by-barco-insider-screening): Wed 12/16 (6:00pm)
+
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Thu 12/17 (2:30pm, 6:30pm, 10:30pm), Fri 12/18 (8:30am, 12:15pm, 4:00pm, 7:45pm), Sat 12/19 (8:30am, 12:15pm, 4:00pm, 7:45pm, 11:30pm), Sun 12/20 (8:30am, 12:15pm, 4:00pm, 7:45pm, 11:30pm), Mon 12/21 (7:30am, 11:50am, 3:00pm, 7:00pm, 10:45pm), Tue 12/22 (7:40am, 11:50am, 3:00pm, 7:00pm, 11:00pm), Wed 12/23 (7:35am, 12:15pm, 3:00pm, 7:00pm, 10:45pm), Thu 12/24 (7:00am, 11:00am, 3:15pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Thu 12/17 (4:15pm, 8:00pm), Fri 12/18 (9:25am, 1:00pm, 4:50pm, 8:30pm), Sat 12/19 (9:25am, 1:00pm, 4:50pm, 8:30pm), Sun 12/20 (9:25am, 1:00pm, 4:50pm, 8:30pm), Mon 12/21 (8:15am, 11:20am, 3:50pm, 7:30pm, 11:15pm), Tue 12/22 (8:15am, 11:20am, 3:50pm, 7:30pm, 11:10pm), Wed 12/23 (8:30am, 11:20am, 10:30pm), Thu 12/24 (7:00am, 10:35am, 2:15pm, 6:00pm)
+
+    * [The Spiral](https://drafthouse.com/raleigh/show/the-spiral): Fri 12/11 (7:30pm), Sat 12/12 (6:30pm), Sun 12/13 (6:00pm), Mon 12/14 (9:00pm), Tue 12/15 (6:45pm)
+
+    * [Werwulf](https://drafthouse.com/raleigh/show/werwulf): Thu 12/24 (2:00pm)
+
 ### Tue 12/8 11:31am
 * New movies: Mr. Irrelevant
 
