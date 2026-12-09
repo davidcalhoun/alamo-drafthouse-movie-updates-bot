@@ -1,6 +1,24 @@
 # los-angeles
 
 ## Movie updates
+### Wed 12/9 3:13pm
+* New movies: The Debut, Streets of Fire, The Warriors, Extreme Prejudice, Hard Times, Southern Comfort, The Getaway 1972
+
+* New screenings: 
+    * [Extreme Prejudice](https://drafthouse.com/los-angeles/show/extreme-prejudice): Sat 1/9 (2:15pm)
+
+    * [Hard Times](https://drafthouse.com/los-angeles/show/hard-times): Sat 1/16 (11:00am)
+
+    * [Southern Comfort](https://drafthouse.com/los-angeles/show/southern-comfort): Mon 1/11 (7:00pm)
+
+    * [Streets Of Fire](https://drafthouse.com/los-angeles/show/streets-of-fire): Sat 1/2 (9:45pm), Wed 1/6 (6:00pm)
+
+    * [The Debut](https://drafthouse.com/los-angeles/show/the-debut): Thu 12/24 (12:45pm, 3:45pm, 6:45pm), Fri 12/25 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Sat 12/26 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Sun 12/27 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Mon 12/28 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Tue 12/29 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Wed 12/30 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm)
+
+    * [The Getaway 1972](https://drafthouse.com/los-angeles/show/the-getaway-1972): Sat 1/9 (11:00am)
+
+    * [The Warriors](https://drafthouse.com/los-angeles/show/the-warriors): Fri 1/1 (9:45pm), Mon 1/4 (7:00pm)
+
 ### Tue 12/8 11:31pm
 * New movies: Pulse 2001, Gozu, Outrageous, THE NAPA BOYS, DIRE DUPLICITY, TERROR TUESDAY: TOURIST TRAP
 
