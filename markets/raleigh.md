@@ -1,6 +1,26 @@
 # raleigh
 
 ## Movie updates
+### Thu 12/10 6:57pm
+* New movies: Chronovisor, Streets of Fire, The Warriors, DIRE DUPLICITY, TERROR TUESDAY: TOURIST TRAP, WEIRD WEDNESDAY: THE APPLE
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Thu 12/17 (11:45pm)
+
+    * [Chronovisor](https://drafthouse.com/raleigh/show/chronovisor): Thu 1/7 (6:30pm)
+
+    * [Dire Duplicity](https://drafthouse.com/raleigh/show/dire-duplicity): Sat 1/2 (6:15pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Sat 12/26 (2:15pm)
+
+    * [Streets Of Fire](https://drafthouse.com/raleigh/show/streets-of-fire): Sat 1/2 (9:30pm), Wed 1/6 (6:30pm)
+
+    * [Terror Tuesday Tourist Trap](https://drafthouse.com/raleigh/show/terror-tuesday-tourist-trap): Tue 1/5 (9:30pm)
+
+    * [The Warriors](https://drafthouse.com/raleigh/show/the-warriors): Fri 1/1 (6:30pm), Mon 1/4 (6:30pm)
+
+    * [Weird Wednesday The Apple](https://drafthouse.com/raleigh/show/weird-wednesday-the-apple): Wed 1/6 (9:30pm)
+
 ### Wed 12/9 11:22am
 * New movies: The Debut
 
