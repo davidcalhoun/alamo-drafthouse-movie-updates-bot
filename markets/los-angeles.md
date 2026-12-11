@@ -1,6 +1,42 @@
 # los-angeles
 
 ## Movie updates
+### Thu 12/10 11:00pm
+* New movies: Alien, The History of Concrete, Phenomena, The Nest 1988, Boorman and the Devil, 48 Hrs., Johnny Handsome, Red Heat, The Driver, The Long Riders, Trespass 1992, Bad Lieutenant: Port of Call New Orleans, OUR HERO, BALTHAZAR
+
+* New screenings: 
+    * [48 Hrs](https://drafthouse.com/los-angeles/show/48-hrs): Wed 2/3 (7:00pm)
+
+    * [Alien](https://drafthouse.com/los-angeles/show/alien): Tue 1/26 (3:00pm, 6:15pm)
+
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Fri 12/18 (10:00am, 10:30am, 1:50pm, 2:20pm, 5:40pm, 9:30pm), Sat 12/19 (10:00am, 10:30am, 1:50pm, 2:20pm, 5:40pm, 9:30pm), Sun 12/20 (10:00am, 10:30am, 1:50pm, 2:20pm, 5:40pm, 9:30pm), Mon 12/21 (10:30am, 12:00pm, 2:15pm, 3:50pm, 6:10pm), Tue 12/22 (10:30am, 12:00pm, 2:15pm, 3:50pm, 6:10pm), Wed 12/23 (10:25am, 11:55am, 2:10pm, 3:45pm, 6:05pm)
+
+    * [Dune Part Three](https://drafthouse.com/los-angeles/show/dune-part-three): Fri 12/18 (8:30am, 12:10pm, 3:50pm, 6:15pm, 7:30pm), Sat 12/19 (8:30am, 12:10pm, 3:50pm, 6:15pm, 7:30pm), Sun 12/20 (8:30am, 12:10pm, 3:50pm, 6:15pm, 7:30pm), Mon 12/21 (11:10am, 2:50pm, 6:30pm, 7:40pm, 10:10pm), Tue 12/22 (11:10am, 2:50pm, 6:30pm, 7:40pm, 10:10pm), Wed 12/23 (11:05am, 2:45pm, 6:25pm, 7:35pm, 10:05pm)
+
+    * [Jeopardy Interactive](https://drafthouse.com/los-angeles/show/jeopardy-interactive): Wed 1/27 (7:00pm), Wed 2/24 (7:00pm)
+
+    * [Johnny Handsome](https://drafthouse.com/los-angeles/show/johnny-handsome): Sun 1/31 (2:30pm)
+
+    * [Our Hero Balthazar](https://drafthouse.com/los-angeles/show/our-hero-balthazar): Tue 2/2 (7:00pm)
+
+    * [Red Heat](https://drafthouse.com/los-angeles/show/red-heat): Sun 1/31 (11:30am)
+
+    * [Terror Tuesday Phenomena](https://drafthouse.com/los-angeles/show/terror-tuesday-phenomena): Tue 1/19 (9:30pm)
+
+    * [Terror Tuesday The Nest 1988](https://drafthouse.com/los-angeles/show/terror-tuesday-the-nest-1988): Tue 1/26 (9:30pm)
+
+    * [The Driver](https://drafthouse.com/los-angeles/show/the-driver): Sun 1/24 (12:15pm)
+
+    * [The History Of Concrete](https://drafthouse.com/los-angeles/show/the-history-of-concrete): Sat 1/30 (11:30am)
+
+    * [The Long Riders](https://drafthouse.com/los-angeles/show/the-long-riders): Sun 1/17 (4:00pm)
+
+    * [Trespass](https://drafthouse.com/los-angeles/show/trespass): Wed 1/20 (7:00pm)
+
+    * [Weird Wednesday Bad Lieutenant Port Of Call New Orleans](https://drafthouse.com/los-angeles/show/weird-wednesday-bad-lieutenant-port-of-call-new-orleans): Wed 1/27 (10:15pm)
+
+    * [Weird Wednesday Boorman And The Devil](https://drafthouse.com/los-angeles/show/weird-wednesday-boorman-and-the-devil): Wed 1/20 (7:15pm)
+
 ### Wed 12/9 3:13pm
 * New movies: The Debut, Streets of Fire, The Warriors, Extreme Prejudice, Hard Times, Southern Comfort, The Getaway 1972
 
