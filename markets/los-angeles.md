@@ -1,6 +1,18 @@
 # los-angeles
 
 ## Movie updates
+### Fri 12/11 4:15pm
+* New movies: SEGA's Stranger Than Heaven, Cowboy Bebop: The Movie Dubbed, Green Room, Cowboy Bebop: The Movie Subtitled
+
+* New screenings: 
+    * [Fan Event Segas Stranger Than Heaven Free Fan Streaming Event](https://drafthouse.com/los-angeles/show/fan-event-segas-stranger-than-heaven-free-fan-streaming-event): Tue 1/5 (6:00pm)
+
+    * [Green Room](https://drafthouse.com/los-angeles/show/green-room): Sat 1/23 (9:30pm)
+
+    * [Special Event Cowboy Bebop The Movie Dubbed 25th Anniversary In 4k](https://drafthouse.com/los-angeles/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k): Mon 1/18 (7:15pm), Wed 1/20 (3:45pm)
+
+    * [Special Event Cowboy Bebop The Movie Subtitled 25th Anniversary In 4k](https://drafthouse.com/los-angeles/show/special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-4k): Tue 1/19 (3:45pm)
+
 ### Thu 12/10 11:00pm
 * New movies: Alien, The History of Concrete, Phenomena, The Nest 1988, Boorman and the Devil, 48 Hrs., Johnny Handsome, Red Heat, The Driver, The Long Riders, Trespass 1992, Bad Lieutenant: Port of Call New Orleans, OUR HERO, BALTHAZAR
 
