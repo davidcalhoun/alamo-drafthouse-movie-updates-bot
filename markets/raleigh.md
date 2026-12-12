@@ -1,6 +1,56 @@
 # raleigh
 
 ## Movie updates
+### Sat 12/12 2:35am
+* New movies: Alien, SEGA's Stranger Than Heaven, Cowboy Bebop: The Movie Subtitled, The History of Concrete, Alligator, Pulse 2001, Ferat Vampire, 48 Hrs., Dog of God, Extreme Prejudice, Hard Times, Johnny Handsome, Red Heat, Southern Comfort, Cowboy Bebop: The Movie Dubbed, The Driver, The Getaway 1972, The Long Riders, Trespass 1992, JEOPARDY! INTERACTIVE, OUR HERO, BALTHAZAR, THE NAPA BOYS
+
+* New screenings: 
+    * [48 Hrs](https://drafthouse.com/raleigh/show/48-hrs): Wed 2/3 (6:30pm)
+
+    * [Alien](https://drafthouse.com/raleigh/show/alien): Fri 1/22 (3:00pm), Tue 1/26 (7:00pm)
+
+    * [Dog Of God](https://drafthouse.com/raleigh/show/dog-of-god): Tue 1/19 (6:15pm)
+
+    * [Drafthouse Recommends Nirvanna The Band The Show The Movie The Commentary Track](https://drafthouse.com/raleigh/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track): Wed 1/13 (7:00pm)
+
+    * [Extreme Prejudice](https://drafthouse.com/raleigh/show/extreme-prejudice): Sat 1/9 (3:45pm)
+
+    * [Fan Event Segas Stranger Than Heaven Free Fan Streaming Event](https://drafthouse.com/raleigh/show/fan-event-segas-stranger-than-heaven-free-fan-streaming-event): Tue 1/5 (9:00pm)
+
+    * [Hard Times](https://drafthouse.com/raleigh/show/hard-times): Sat 1/16 (12:30pm)
+
+    * [Jeopardy Interactive](https://drafthouse.com/raleigh/show/jeopardy-interactive): Wed 1/27 (7:00pm), Wed 2/24 (7:00pm)
+
+    * [Johnny Handsome](https://drafthouse.com/raleigh/show/johnny-handsome): Sun 1/31 (3:30pm)
+
+    * [Our Hero Balthazar](https://drafthouse.com/raleigh/show/our-hero-balthazar): Tue 2/2 (6:30pm)
+
+    * [Red Heat](https://drafthouse.com/raleigh/show/red-heat): Sun 1/31 (12:30pm)
+
+    * [Southern Comfort](https://drafthouse.com/raleigh/show/southern-comfort): Mon 1/11 (6:30pm)
+
+    * [Special Event Cowboy Bebop The Movie Dubbed 25th Anniversary In 4k](https://drafthouse.com/raleigh/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k): Tue 1/19 (3:00pm)
+
+    * [Special Event Cowboy Bebop The Movie Subtitled 25th Anniversary In 4k](https://drafthouse.com/raleigh/show/special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-4k): Mon 1/18 (7:00pm), Wed 1/20 (3:00pm)
+
+    * [Terror Tuesday Alligator](https://drafthouse.com/raleigh/show/terror-tuesday-alligator): Tue 1/19 (9:00pm)
+
+    * [Terror Tuesday Pulse 2001](https://drafthouse.com/raleigh/show/terror-tuesday-pulse-2001): Tue 1/12 (9:30pm)
+
+    * [The Driver](https://drafthouse.com/raleigh/show/the-driver): Sun 1/24 (12:30pm)
+
+    * [The Getaway 1972](https://drafthouse.com/raleigh/show/the-getaway-1972): Sat 1/9 (12:30pm)
+
+    * [The History Of Concrete](https://drafthouse.com/raleigh/show/the-history-of-concrete): Sat 1/30 (12:30pm)
+
+    * [The Long Riders](https://drafthouse.com/raleigh/show/the-long-riders): Sun 1/17 (3:35pm)
+
+    * [The Napa Boys](https://drafthouse.com/raleigh/show/the-napa-boys): Sun 1/10 (3:30pm)
+
+    * [Trespass](https://drafthouse.com/raleigh/show/trespass): Wed 1/20 (7:00pm)
+
+    * [Weird Wednesday Ferat Vampire](https://drafthouse.com/raleigh/show/weird-wednesday-ferat-vampire): Tue 1/26 (10:00pm)
+
 ### Thu 12/10 6:57pm
 * New movies: Chronovisor, Streets of Fire, The Warriors, DIRE DUPLICITY, TERROR TUESDAY: TOURIST TRAP, WEIRD WEDNESDAY: THE APPLE
 
