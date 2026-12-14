@@ -1,6 +1,66 @@
 # raleigh
 
 ## Movie updates
+### Mon 12/14 5:16pm
+* New movies: The Prestige: 20th Anniversary, Birth, Gattaca, Happy Together, Best in Show, JURASSIC PARK, MOVIE PARTY: CLUE, PERFECT BLUE SUBTITLED, SAD GIRL CINEMA CLUB: ANNA KARENINA 2012, SOCIETY, STEEL MAGNOLIAS
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Thu 12/17 (2:15pm, 3:45pm, 5:45pm, 7:30pm, 8:45pm, 10:45pm, 11:15pm), Fri 12/18 (11:15am, 12:45pm, 2:30pm, 3:25pm, 4:45pm, 6:15pm, 8:30pm, 10:15pm, 10:30pm, 11:30pm), Sat 12/19 (8:00am, 11:15am, 12:00pm, 12:45pm, 2:30pm, 3:45pm, 4:45pm, 6:15pm, 7:30pm, 8:30pm, 9:45pm, 10:30pm), Sun 12/20 (8:00am, 11:15am, 12:45pm, 2:30pm, 3:45pm, 4:45pm, 6:15pm, 7:30pm, 8:30pm, 11:20pm), Mon 12/21 (8:00am, 9:00am, 11:15am, 12:45pm, 1:00pm, 2:30pm, 3:20pm, 4:45pm, 4:45pm, 6:15pm, 7:45pm, 8:30pm, 10:30pm), Tue 12/22 (8:30am, 9:00am, 12:15pm, 2:30pm, 4:00pm, 4:45pm, 6:15pm, 7:45pm, 7:45pm, 9:30pm, 11:30pm), Wed 12/23 (8:00am, 8:30am, 11:15am, 11:45am, 12:15pm, 2:30pm, 3:30pm, 4:45pm, 6:15pm, 7:30pm, 7:45pm, 10:30pm), Thu 12/24 (9:00am, 9:30am, 10:00am, 12:00pm, 1:45pm, 5:30pm)
+
+    * [Behemoth](https://drafthouse.com/raleigh/show/behemoth): Thu 12/17 (11:30am)
+
+    * [Best In Show](https://drafthouse.com/raleigh/show/best-in-show): Sun 1/3 (4:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Thu 12/17 (5:00pm, 6:15pm, 10:15pm), Fri 12/18 (8:00am, 9:00am, 9:30am, 10:30am, 11:15am, 1:30pm, 3:00pm, 5:15pm, 6:45pm, 9:00pm), Sat 12/19 (7:30am, 9:00am, 9:30am, 10:45am, 11:20am, 1:15pm, 3:00pm, 5:15pm, 6:45pm, 9:00pm), Sun 12/20 (9:00am, 9:30am, 10:45am, 11:15am, 1:15pm, 3:00pm, 5:15pm, 6:45pm, 9:00pm, 10:30pm), Mon 12/21 (7:30am, 9:00am, 9:30am, 10:45am, 11:45am, 12:20pm, 1:15pm, 3:00pm, 4:00pm, 5:15pm, 6:45pm, 8:30pm, 9:00pm, 10:00pm), Tue 12/22 (7:40am, 9:00am, 10:45am, 11:30am, 1:00pm, 1:10pm, 4:00pm, 5:00pm, 8:30pm, 9:00pm), Wed 12/23 (7:30am, 9:00am, 10:45am, 1:00pm, 1:00pm, 3:00pm, 4:00pm, 4:45pm, 6:45pm, 8:30pm, 8:30pm, 10:00pm), Thu 12/24 (8:00am, 8:30am, 9:30am, 10:00am, 12:05pm, 1:15pm, 5:00pm)
+
+    * [Dune Part Two](https://drafthouse.com/raleigh/show/dune-part-two): Thu 12/17 (1:00pm)
+
+    * [Ebenezer](https://drafthouse.com/raleigh/show/ebenezer): Thu 12/17 (11:30am)
+
+    * [Elf](https://drafthouse.com/raleigh/show/elf): Thu 12/17 (12:00pm)
+
+    * [Elsinore](https://drafthouse.com/raleigh/show/elsinore): Thu 12/17 (1:00pm)
+
+    * [Focker In Law](https://drafthouse.com/raleigh/show/focker-in-law): Thu 12/17 (12:30pm), Fri 12/18 (9:00am), Sun 12/20 (9:00am), Tue 12/22 (10:00am)
+
+    * [Gattaca](https://drafthouse.com/raleigh/show/gattaca): Wed 3/17 (6:00pm)
+
+    * [Hexed](https://drafthouse.com/raleigh/show/hexed): Thu 12/17 (2:45pm), Fri 12/18 (8:00am), Sat 12/19 (9:00am), Sun 12/20 (8:00am), Mon 12/21 (9:30am), Tue 12/22 (9:30am), Wed 12/23 (10:00am)
+
+    * [I Play Rocky](https://drafthouse.com/raleigh/show/i-play-rocky): Thu 12/17 (11:00am)
+
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Thu 12/24 (2:45pm)
+
+    * [Jurassic Park](https://drafthouse.com/raleigh/show/jurassic-park): Sat 1/16 (3:15pm)
+
+    * [Movie Party Clue](https://drafthouse.com/raleigh/show/movie-party-clue): Mon 1/25 (7:00pm)
+
+    * [Perfect Blue](https://drafthouse.com/raleigh/show/perfect-blue): Sun 1/3 (6:35pm)
+
+    * [Queer Film Theory 101 Happy Together](https://drafthouse.com/raleigh/show/queer-film-theory-101-happy-together): Sat 1/23 (3:30pm)
+
+    * [Sad Girl Cinema Club Anna Karenina 2012](https://drafthouse.com/raleigh/show/sad-girl-cinema-club-anna-karenina-2012): Sun 1/17 (6:30pm)
+
+    * [Society](https://drafthouse.com/raleigh/show/society): Tue 1/12 (6:30pm)
+
+    * [Steel Magnolias](https://drafthouse.com/raleigh/show/steel-magnolias): Sun 1/17 (12:30pm)
+
+    * [The Angry Birds Movie 3](https://drafthouse.com/raleigh/show/the-angry-birds-movie-3): Thu 12/24 (9:00am, 11:45am, 3:45pm)
+
+    * [The Holiday 20th Anniversary](https://drafthouse.com/raleigh/show/the-holiday-20th-anniversary): Thu 12/17 (12:30pm), Fri 12/18 (12:00pm), Sun 12/20 (12:00pm), Tue 12/22 (12:40pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/raleigh/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/17 (12:00pm, 3:15pm, 7:00pm, 10:00pm), Fri 12/18 (10:00am, 2:00pm, 6:00pm, 9:45pm), Sat 12/19 (10:00am, 2:00pm, 6:00pm, 10:00pm), Sun 12/20 (10:00am, 2:00pm, 6:00pm, 9:45pm), Mon 12/21 (10:00am, 2:00pm, 6:00pm, 9:45pm), Tue 12/22 (10:00am, 2:00pm, 6:00pm, 9:45pm), Wed 12/23 (10:00am, 2:00pm, 6:00pm, 9:45pm)
+
+    * [The Odyssey](https://drafthouse.com/raleigh/show/the-odyssey): Thu 12/17 (1:30pm)
+
+    * [The Prestige 20th Anniversary](https://drafthouse.com/raleigh/show/the-prestige-20th-anniversary): Thu 1/28 (4:15pm, 7:30pm), Fri 1/29 (4:15pm, 7:30pm), Sat 1/30 (4:15pm, 7:30pm), Sun 1/31 (4:15pm, 7:30pm)
+
+    * [Violent Night 2](https://drafthouse.com/raleigh/show/violent-night-2): Thu 12/17 (11:00am), Sun 12/20 (10:15pm), Mon 12/21 (10:15pm), Tue 12/22 (10:15pm)
+
+    * [Weird Wednesday Birth](https://drafthouse.com/raleigh/show/weird-wednesday-birth): Wed 12/16 (9:35pm)
+
+    * [Werwulf](https://drafthouse.com/raleigh/show/werwulf): Thu 12/24 (3:45pm, 5:15pm, 7:00pm)
+
 ### Sat 12/12 2:35am
 * New movies: Alien, SEGA's Stranger Than Heaven, Cowboy Bebop: The Movie Subtitled, The History of Concrete, Alligator, Pulse 2001, Ferat Vampire, 48 Hrs., Dog of God, Extreme Prejudice, Hard Times, Johnny Handsome, Red Heat, Southern Comfort, Cowboy Bebop: The Movie Dubbed, The Driver, The Getaway 1972, The Long Riders, Trespass 1992, JEOPARDY! INTERACTIVE, OUR HERO, BALTHAZAR, THE NAPA BOYS
 
