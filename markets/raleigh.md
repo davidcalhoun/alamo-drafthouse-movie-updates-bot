@@ -1,6 +1,14 @@
 # raleigh
 
 ## Movie updates
+### Tue 12/15 11:39am
+* New movies: Artificial, Invasion of the Body Snatchers 1978
+
+* New screenings: 
+    * [Guest Selects Invasion Of The Body Snatchers 1978](https://drafthouse.com/raleigh/show/guest-selects-invasion-of-the-body-snatchers-1978): Fri 1/1 (9:30pm)
+
+    * [Livestream Q A Artificial](https://drafthouse.com/raleigh/show/livestream-q-a-artificial): Mon 1/4 (8:30pm)
+
 ### Mon 12/14 5:16pm
 * New movies: The Prestige: 20th Anniversary, Birth, Gattaca, Happy Together, Best in Show, JURASSIC PARK, MOVIE PARTY: CLUE, PERFECT BLUE SUBTITLED, SAD GIRL CINEMA CLUB: ANNA KARENINA 2012, SOCIETY, STEEL MAGNOLIAS
 
