@@ -1,6 +1,62 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/15 12:22am
+* New movies: The Prestige: 20th Anniversary, Chronovisor, Just Mercy, Face/Off, Happy Together, Best in Show, Boogie Nights, Dog of God, Gattaca, Henry Fool, Jurassic Park, My Best Friend's Wedding, Society, Steel Magnolias, The End of Evangelion, MOVIE PARTY: CLUE, PERFECT BLUE SUBTITLED, SAD GIRL CINEMA CLUB: ANNA KARENINA 2012
+
+* New screenings: 
+    * [Alamo Drafthouse Movie Book Club Just Mercy](https://drafthouse.com/los-angeles/show/alamo-drafthouse-movie-book-club-just-mercy): Mon 1/18 (7:00pm)
+
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Thu 12/17 (3:15pm, 3:45pm, 7:00pm, 7:30pm, 10:45pm, 11:15pm, 11:30pm), Fri 12/18 (7:30am, 10:45am, 11:00am, 11:20am, 2:35pm, 2:50pm, 3:10pm, 5:00pm, 6:25pm, 6:40pm, 8:50pm, 10:15pm, 10:30pm), Sat 12/19 (7:10am, 10:45am, 11:00am, 1:40pm, 2:35pm, 2:50pm, 5:00pm, 6:25pm, 6:40pm, 8:50pm, 10:15pm, 10:30pm), Sun 12/20 (7:10am, 11:00am, 1:30pm, 2:20pm, 2:50pm, 5:00pm, 5:20pm, 6:40pm, 8:50pm, 9:10pm, 10:30pm), Mon 12/21 (9:30am, 11:00am, 1:30pm, 2:50pm, 4:45pm, 5:20pm, 6:40pm, 8:35pm, 10:15pm, 10:30pm, 10:45pm), Tue 12/22 (10:45am, 11:00am, 1:30pm, 2:35pm, 2:50pm, 5:00pm, 6:25pm, 6:40pm, 8:50pm, 10:15pm, 10:30pm, 10:45pm), Wed 12/23 (11:00am, 11:20am, 11:30am, 2:50pm, 3:10pm, 6:40pm, 9:00pm, 10:30pm, 10:45pm)
+
+    * [Behemoth](https://drafthouse.com/los-angeles/show/behemoth): Thu 12/17 (12:40pm), Fri 12/18 (1:40pm), Sat 12/19 (1:40pm), Sun 12/20 (1:40pm), Mon 12/21 (1:20pm), Tue 12/22 (1:40pm), Wed 12/23 (3:20pm)
+
+    * [Best In Show](https://drafthouse.com/los-angeles/show/best-in-show): Sun 1/3 (4:00pm)
+
+    * [Boogie Nights](https://drafthouse.com/los-angeles/show/boogie-nights): Mon 3/29 (7:00pm)
+
+    * [Chronovisor](https://drafthouse.com/los-angeles/show/chronovisor): Thu 1/7 (7:00pm)
+
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Thu 12/17 (12:50pm, 3:40pm, 10:30pm), Fri 12/18 (7:00pm, 10:10pm), Sat 12/19 (10:30am, 9:10pm), Sun 12/20 (10:20am, 9:10pm), Mon 12/21 (10:20am, 9:10pm), Tue 12/22 (10:20am, 9:00pm), Wed 12/23 (7:00pm, 10:10pm)
+
+    * [Dog Of God](https://drafthouse.com/los-angeles/show/dog-of-god): Tue 1/19 (7:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/los-angeles/show/dune-part-three): Thu 12/17 (6:50pm), Sat 12/19 (5:30pm), Tue 12/22 (5:20pm), Wed 12/23 (4:00pm)
+
+    * [Elf](https://drafthouse.com/los-angeles/show/elf): Sun 12/20 (11:30am)
+
+    * [Elsinore](https://drafthouse.com/los-angeles/show/elsinore): Sun 12/20 (6:10pm), Tue 12/22 (9:00am)
+
+    * [Face Off](https://drafthouse.com/los-angeles/show/face-off): Sun 2/7 (7:00pm)
+
+    * [Gattaca](https://drafthouse.com/los-angeles/show/gattaca): Wed 3/17 (7:00pm)
+
+    * [Henry Fool](https://drafthouse.com/los-angeles/show/henry-fool): Sat 2/27 (4:00pm)
+
+    * [Jurassic Park](https://drafthouse.com/los-angeles/show/jurassic-park): Sat 1/16 (3:00pm)
+
+    * [Movie Party Clue](https://drafthouse.com/los-angeles/show/movie-party-clue): Sun 1/24 (6:30pm), Mon 1/25 (7:30pm)
+
+    * [My Best Friends Wedding](https://drafthouse.com/los-angeles/show/my-best-friends-wedding): Mon 2/8 (7:00pm)
+
+    * [Perfect Blue](https://drafthouse.com/los-angeles/show/perfect-blue): Sun 1/3 (6:45pm)
+
+    * [Queer Film Theory 101 Happy Together](https://drafthouse.com/los-angeles/show/queer-film-theory-101-happy-together): Mon 1/25 (7:00pm)
+
+    * [Sad Girl Cinema Club Anna Karenina 2012](https://drafthouse.com/los-angeles/show/sad-girl-cinema-club-anna-karenina-2012): Sun 1/17 (7:00pm)
+
+    * [Society](https://drafthouse.com/los-angeles/show/society): Thu 1/14 (6:00pm)
+
+    * [Steel Magnolias](https://drafthouse.com/los-angeles/show/steel-magnolias): Mon 1/18 (4:00pm)
+
+    * [The End Of Evangelion](https://drafthouse.com/los-angeles/show/the-end-of-evangelion): Fri 3/19 (9:30pm)
+
+    * [The Holiday 20th Anniversary](https://drafthouse.com/los-angeles/show/the-holiday-20th-anniversary): Thu 12/17 (1:30pm), Fri 12/18 (10:10am), Sat 12/19 (10:10am), Sun 12/20 (10:10am), Mon 12/21 (12:00pm), Tue 12/22 (10:10am), Wed 12/23 (11:30am)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/los-angeles/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/17 (12:50pm, 2:20pm, 6:10pm, 10:00pm), Fri 12/18 (10:20am, 2:10pm, 6:00pm, 9:50pm), Sat 12/19 (10:20am, 2:10pm, 6:00pm, 9:50pm), Sun 12/20 (10:20am, 2:10pm, 6:00pm, 9:50pm), Mon 12/21 (10:20am, 2:10pm, 6:00pm, 9:50pm), Tue 12/22 (10:20am, 2:10pm, 6:00pm, 9:50pm), Wed 12/23 (10:20am, 2:10pm, 6:00pm, 9:50pm)
+
+    * [The Prestige 20th Anniversary](https://drafthouse.com/los-angeles/show/the-prestige-20th-anniversary): Thu 1/28 (2:30pm, 6:00pm, 9:30pm), Fri 1/29 (11:15am, 2:45pm, 6:15pm, 9:45pm), Sat 1/30 (11:15am, 2:45pm, 6:15pm, 9:45pm), Sun 1/31 (11:15am, 2:45pm, 6:15pm, 9:45pm), Mon 2/1 (11:15am, 2:45pm, 6:15pm, 9:45pm), Tue 2/2 (11:15am, 2:45pm, 6:15pm, 9:45pm), Wed 2/3 (11:15am, 2:45pm, 6:15pm, 9:45pm)
+
 ### Fri 12/11 4:15pm
 * New movies: SEGA's Stranger Than Heaven, Cowboy Bebop: The Movie Dubbed, Green Room, Cowboy Bebop: The Movie Subtitled
 
