@@ -1,6 +1,30 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/15 8:11pm
+* New movies: Artificial, Artificial, Chicago, Invasion of the Body Snatchers 1978, Full Moon Rising: The Charles Band Story, Ong-Bak: The Thai Warrior, Eve's Bayou, Bad Channels Shorts Program, Get Carter 1971
+
+* New screenings: 
+    * [Artificial](https://drafthouse.com/los-angeles/show/artificial): Thu 1/7 (2:45pm, 6:15pm), Fri 1/8 (2:45pm, 6:15pm), Sat 1/9 (2:45pm, 6:15pm), Sun 1/10 (2:45pm, 6:15pm)
+
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Fri 12/18 (11:15pm), Sat 12/19 (11:15pm), Sun 12/20 (11:15pm)
+
+    * [Get Carter 1971](https://drafthouse.com/los-angeles/show/get-carter-1971): Thu 1/14 (7:00pm)
+
+    * [Guest Selects Invasion Of The Body Snatchers 1978](https://drafthouse.com/los-angeles/show/guest-selects-invasion-of-the-body-snatchers-1978): Mon 1/4 (9:45pm)
+
+    * [Live Q A Full Moon Rising The Charles Band Story](https://drafthouse.com/los-angeles/show/live-q-a-full-moon-rising-the-charles-band-story): Tue 1/5 (7:00pm)
+
+    * [Livestream Q A Artificial](https://drafthouse.com/los-angeles/show/livestream-q-a-artificial): Mon 1/4 (5:30pm)
+
+    * [Movie Party Chicago](https://drafthouse.com/los-angeles/show/movie-party-chicago): Mon 2/1 (7:00pm)
+
+    * [Ong Bak The Thai Warrior 2003](https://drafthouse.com/los-angeles/show/ong-bak-the-thai-warrior-2003): Mon 1/25 (10:00pm)
+
+    * [Sad Girl Cinema Club Eves Bayou](https://drafthouse.com/los-angeles/show/sad-girl-cinema-club-eves-bayou): Sun 2/21 (7:00pm)
+
+    * [Weird Wednesday Bad Channels Shorts Program](https://drafthouse.com/los-angeles/show/weird-wednesday-bad-channels-shorts-program): Wed 1/20 (8:00pm)
+
 ### Tue 12/15 12:22am
 * New movies: The Prestige: 20th Anniversary, Chronovisor, Just Mercy, Face/Off, Happy Together, Best in Show, Boogie Nights, Dog of God, Gattaca, Henry Fool, Jurassic Park, My Best Friend's Wedding, Society, Steel Magnolias, The End of Evangelion, MOVIE PARTY: CLUE, PERFECT BLUE SUBTITLED, SAD GIRL CINEMA CLUB: ANNA KARENINA 2012
 
