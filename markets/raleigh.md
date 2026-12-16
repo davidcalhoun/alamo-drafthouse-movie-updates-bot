@@ -1,6 +1,24 @@
 # raleigh
 
 ## Movie updates
+### Wed 12/16 2:57am
+* New movies: Chicago, Full Moon Rising: The Charles Band Story, Ong-Bak: The Thai Warrior, Eve's Bayou, Bad Channels Shorts Program, Get Carter 1971
+
+* New screenings: 
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Sat 12/19 (10:20am)
+
+    * [Full Moon Rising The Charles Band Story](https://drafthouse.com/raleigh/show/full-moon-rising-the-charles-band-story): Tue 1/5 (6:00pm)
+
+    * [Get Carter 1971](https://drafthouse.com/raleigh/show/get-carter-1971): Thu 1/14 (7:00pm)
+
+    * [Movie Party Chicago](https://drafthouse.com/raleigh/show/movie-party-chicago): Mon 2/1 (7:00pm)
+
+    * [Ong Bak The Thai Warrior 2003](https://drafthouse.com/raleigh/show/ong-bak-the-thai-warrior-2003): Mon 1/25 (9:45pm)
+
+    * [Sad Girl Cinema Club Eves Bayou](https://drafthouse.com/raleigh/show/sad-girl-cinema-club-eves-bayou): Sun 2/21 (6:30pm)
+
+    * [Weird Wednesday Bad Channels Shorts Program](https://drafthouse.com/raleigh/show/weird-wednesday-bad-channels-shorts-program): Wed 1/20 (9:45pm)
+
 ### Tue 12/15 11:39am
 * New movies: Artificial, Invasion of the Body Snatchers 1978
 
