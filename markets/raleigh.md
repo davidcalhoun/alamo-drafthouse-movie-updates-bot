@@ -1,6 +1,12 @@
 # raleigh
 
 ## Movie updates
+### Thu 12/17 2:39pm
+* New movies: The Hedonist
+
+* New screenings: 
+    * [Weird Wednesday The Hedonist](https://drafthouse.com/raleigh/show/weird-wednesday-the-hedonist): Wed 1/13 (9:30pm)
+
 ### Wed 12/16 2:57am
 * New movies: Chicago, Full Moon Rising: The Charles Band Story, Ong-Bak: The Thai Warrior, Eve's Bayou, Bad Channels Shorts Program, Get Carter 1971
 
