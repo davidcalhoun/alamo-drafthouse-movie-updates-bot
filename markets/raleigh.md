@@ -1,6 +1,12 @@
 # raleigh
 
 ## Movie updates
+### Fri 12/18 12:38pm
+* New movies: Artificial
+
+* New screenings: 
+    * [Artificial](https://drafthouse.com/raleigh/show/artificial): Thu 1/7 (3:15pm, 6:45pm, 10:15pm), Fri 1/8 (11:30am, 3:15pm, 6:45pm, 10:15pm), Sat 1/9 (11:30am, 3:15pm, 6:45pm, 10:15pm), Sun 1/10 (11:30am, 3:15pm, 6:45pm, 10:15pm)
+
 ### Thu 12/17 2:39pm
 * New movies: The Hedonist
 
