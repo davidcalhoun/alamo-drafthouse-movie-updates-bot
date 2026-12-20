@@ -1,6 +1,16 @@
 # los-angeles
 
 ## Movie updates
+### Sat 12/19 4:35pm
+* New movies: Ugly Cry, Ugly Cry, Tales From the Crypt Marathon
+
+* New screenings: 
+    * [Free Victory Screening Tales From The Crypt Marathon](https://drafthouse.com/los-angeles/show/free-victory-screening-tales-from-the-crypt-marathon): Sat 1/23 (11:00am)
+
+    * [Live Q A Ugly Cry](https://drafthouse.com/los-angeles/show/live-q-a-ugly-cry): Fri 1/8 (7:30pm)
+
+    * [Ugly Cry](https://drafthouse.com/los-angeles/show/ugly-cry): Sat 1/9 (7:15pm), Sun 1/10 (12:30pm), Mon 1/11 (9:45pm), Tue 1/12 (6:45pm), Wed 1/13 (4:15pm), Thu 1/14 (9:00pm)
+
 ### Tue 12/15 8:11pm
 * New movies: Artificial, Artificial, Chicago, Invasion of the Body Snatchers 1978, Full Moon Rising: The Charles Band Story, Ong-Bak: The Thai Warrior, Eve's Bayou, Bad Channels Shorts Program, Get Carter 1971
 
