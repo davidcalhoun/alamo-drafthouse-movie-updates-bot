@@ -1,6 +1,28 @@
 # los-angeles
 
 ## Movie updates
+### Mon 12/21 3:28pm
+* New movies: Frankenstein 2025
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Thu 12/24 (9:30am, 11:15am, 11:30am, 1:15pm, 3:15pm), Fri 12/25 (12:45pm, 4:30pm, 8:15pm, 9:00pm), Sat 12/26 (1:00pm, 4:45pm, 8:30pm, 9:00pm), Sun 12/27 (1:00pm, 4:45pm, 8:30pm, 9:00pm), Mon 12/28 (1:00pm, 4:45pm, 5:10pm, 8:30pm, 9:00pm), Tue 12/29 (10:50am, 12:15pm, 4:00pm, 7:45pm, 9:00pm), Wed 12/30 (12:45pm, 4:30pm, 8:15pm, 9:00pm)
+
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Thu 12/24 (9:30am), Fri 12/25 (11:15am), Sat 12/26 (11:15am), Sun 12/27 (11:15am), Mon 12/28 (1:15pm), Tue 12/29 (10:00am), Wed 12/30 (11:15am)
+
+    * [Dune Part Three](https://drafthouse.com/los-angeles/show/dune-part-three): Thu 12/24 (10:15am, 11:45am, 12:20pm, 3:30pm, 7:10pm), Fri 12/25 (1:30pm, 5:10pm, 8:50pm), Sat 12/26 (1:30pm, 5:10pm, 8:50pm), Sun 12/27 (1:15pm, 4:55pm, 8:35pm), Mon 12/28 (1:30pm, 4:30pm, 8:10pm, 9:00pm), Tue 12/29 (1:10pm, 2:40pm, 4:50pm, 8:30pm), Wed 12/30 (11:40am, 3:20pm, 8:00pm)
+
+    * [Live Q A Ugly Cry](https://drafthouse.com/los-angeles/show/live-q-a-ugly-cry): Fri 1/8 (5:00pm)
+
+    * [Mars Attacks](https://drafthouse.com/los-angeles/show/mars-attacks): Sat 12/26 (10:00am), Sun 12/27 (10:00am), Mon 12/28 (10:15am), Wed 12/30 (9:45am)
+
+    * [Special Event Frankenstein 2025 The Reborn Cut](https://drafthouse.com/los-angeles/show/special-event-frankenstein-2025-the-reborn-cut): Thu 12/31 (7:00pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/los-angeles/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/24 (9:00am), Fri 12/25 (11:20am), Sat 12/26 (11:20am), Sun 12/27 (11:00am), Mon 12/28 (12:00pm), Tue 12/29 (11:30am), Wed 12/30 (9:30am)
+
+    * [Werwulf](https://drafthouse.com/los-angeles/show/werwulf): Thu 12/24 (3:00pm, 4:00pm, 5:00pm, 6:15pm, 7:15pm), Fri 12/25 (2:30pm, 3:15pm, 5:45pm, 6:30pm, 9:45pm), Sat 12/26 (2:30pm, 3:15pm, 5:45pm, 6:30pm, 9:45pm), Sun 12/27 (2:30pm, 3:00pm, 5:45pm, 6:15pm, 9:30pm), Mon 12/28 (11:15am, 2:30pm, 5:45pm, 10:15pm), Tue 12/29 (9:00am, 11:15am, 2:30pm, 5:45pm, 10:00pm), Wed 12/30 (11:30am, 1:30pm, 2:30pm, 2:45pm, 4:45pm, 5:45pm, 6:00pm, 6:15pm, 9:15pm, 9:30pm)
+
+    * [When Harry Met Sally](https://drafthouse.com/los-angeles/show/when-harry-met-sally): Fri 12/25 (10:00am), Mon 12/28 (10:10am)
+
 ### Sat 12/19 4:35pm
 * New movies: Ugly Cry, Ugly Cry, Tales From the Crypt Marathon
 
