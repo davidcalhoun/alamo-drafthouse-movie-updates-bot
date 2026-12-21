@@ -1,6 +1,11 @@
 # raleigh
 
 ## Movie updates
+### Mon 12/21 1:50pm
+
+* New screenings: 
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Mon 12/28 (10:30am)
+
 ### Fri 12/18 12:38pm
 * New movies: Artificial
 
