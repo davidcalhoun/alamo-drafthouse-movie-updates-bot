@@ -1,6 +1,11 @@
 # raleigh
 
 ## Movie updates
+### Tue 12/22 4:51pm
+* New movies: Mystery Voyage
+
+
+
 ### Mon 12/21 8:17pm
 * New movies: Mars Attacks!
 
