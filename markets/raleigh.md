@@ -1,6 +1,34 @@
 # raleigh
 
 ## Movie updates
+### Mon 12/21 8:17pm
+* New movies: Mars Attacks!
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Fri 12/25 (11:30am, 1:15pm, 5:00pm, 9:00pm), Sat 12/26 (10:45am, 1:15pm, 2:30pm, 6:15pm), Sun 12/27 (10:30am, 12:15pm, 2:30pm, 6:15pm, 10:15pm), Mon 12/28 (10:00am, 1:45pm, 2:00pm, 8:30pm, 10:35pm), Tue 12/29 (1:05pm, 1:30pm, 2:00pm, 5:00pm, 5:30pm, 9:00pm, 10:15pm), Wed 12/30 (2:00pm, 4:45pm, 9:00pm, 10:15pm), Thu 12/31 (8:00am, 9:30am, 11:05am, 1:45pm, 2:00pm, 4:45pm, 5:30pm, 6:45pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Fri 12/25 (1:35pm, 5:15pm, 9:00pm), Sat 12/26 (10:15am, 5:15pm, 9:00pm), Sun 12/27 (10:15am), Mon 12/28 (2:30pm, 6:30pm, 10:15pm), Tue 12/29 (1:45pm, 5:15pm, 8:45pm), Wed 12/30 (2:05pm, 8:30pm), Thu 12/31 (9:00am, 10:00am, 11:35am, 1:00pm, 1:30pm, 3:10pm, 5:15pm)
+
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Sat 12/26 (8:00am, 3:45pm, 7:00pm, 10:15pm), Sun 12/27 (8:00am, 12:00pm, 3:45pm, 7:15pm, 10:30pm), Tue 12/29 (10:30am), Wed 12/30 (10:30am), Thu 12/31 (7:30am, 10:40am, 12:15pm, 2:50pm, 6:15pm)
+
+    * [Mars Attacks](https://drafthouse.com/raleigh/show/mars-attacks): Wed 12/30 (5:45pm), Thu 12/31 (3:30pm)
+
+    * [Mr Irrelevant](https://drafthouse.com/raleigh/show/mr-irrelevant): Sun 12/27 (9:30am), Thu 12/31 (8:30am)
+
+    * [The Angry Birds Movie 3](https://drafthouse.com/raleigh/show/the-angry-birds-movie-3): Sat 12/26 (9:00pm), Sun 12/27 (9:30am, 12:15pm, 9:00pm), Mon 12/28 (9:30pm), Tue 12/29 (9:30pm), Wed 12/30 (9:45pm), Thu 12/31 (9:00am, 12:00pm, 2:45pm, 6:00pm)
+
+    * [The Apartment](https://drafthouse.com/raleigh/show/the-apartment): Tue 12/29 (2:45pm, 9:15pm), Wed 12/30 (1:15pm)
+
+    * [The Debut](https://drafthouse.com/raleigh/show/the-debut): Tue 12/29 (11:45am), Wed 12/30 (10:05am), Thu 12/31 (9:30am)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/raleigh/show/the-hunger-games-sunrise-on-the-reaping): Fri 12/25 (9:00am), Sat 12/26 (8:00am), Sun 12/27 (8:15am), Mon 12/28 (11:00am), Tue 12/29 (9:30am), Wed 12/30 (11:00am)
+
+    * [The Shining](https://drafthouse.com/raleigh/show/the-shining): Mon 12/28 (2:45pm), Tue 12/29 (10:35pm), Wed 12/30 (2:45pm)
+
+    * [Werwulf](https://drafthouse.com/raleigh/show/werwulf): Fri 12/25 (10:30am, 3:30pm, 6:45pm, 9:30pm), Sat 12/26 (10:00am, 2:00pm, 5:15pm, 8:30pm, 10:15pm), Sun 12/27 (8:00am, 2:00pm, 4:00pm, 5:15pm, 7:00pm, 8:30pm, 10:15pm), Mon 12/28 (11:00am, 10:30pm), Tue 12/29 (10:40am), Wed 12/30 (11:00am), Thu 12/31 (8:00am, 8:30am, 10:00am, 1:15pm, 4:45pm, 6:30pm)
+
+    * [When Harry Met Sally](https://drafthouse.com/raleigh/show/when-harry-met-sally): Mon 12/28 (5:45pm), Tue 12/29 (10:15am)
+
 ### Mon 12/21 1:50pm
 
 * New screenings: 
