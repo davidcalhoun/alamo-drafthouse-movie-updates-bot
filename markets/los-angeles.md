@@ -1,6 +1,14 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/22 12:16pm
+* New movies: Tangles, Tangles, Mystery Voyage
+
+* New screenings: 
+    * [Advance Screening Tangles Early Access](https://drafthouse.com/los-angeles/show/advance-screening-tangles-early-access): Wed 1/20 (6:30pm)
+
+    * [Tangles](https://drafthouse.com/los-angeles/show/tangles): Thu 1/21 (4:00pm, 6:50pm), Sat 1/23 (4:40pm, 7:30pm), Sun 1/24 (4:40pm, 7:30pm)
+
 ### Mon 12/21 3:28pm
 * New movies: Frankenstein 2025
 
