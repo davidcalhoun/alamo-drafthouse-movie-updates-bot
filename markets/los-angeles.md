@@ -1,6 +1,19 @@
 # los-angeles
 
 ## Movie updates
+### Tue 12/22 5:07pm
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Fri 1/1 (10:25am, 2:10pm, 6:00pm, 9:30pm), Sat 1/2 (10:25am, 2:10pm, 6:00pm, 9:30pm), Sun 1/3 (10:25am, 2:10pm, 6:00pm, 9:20pm)
+
+    * [Dune Part Three](https://drafthouse.com/los-angeles/show/dune-part-three): Fri 1/1 (11:00am, 2:40pm, 6:20pm, 9:50pm), Sat 1/2 (10:40am, 2:20pm, 6:00pm, 9:50pm), Sun 1/3 (10:40am, 2:20pm, 6:00pm, 9:50pm)
+
+    * [Mr Irrelevant](https://drafthouse.com/los-angeles/show/mr-irrelevant): Thu 12/31 (11:40am, 3:00pm, 6:20pm), Fri 1/1 (11:20am, 2:40pm, 6:00pm, 9:20pm), Sat 1/2 (11:20am, 2:40pm, 6:00pm, 9:20pm), Sun 1/3 (11:50am, 3:10pm, 6:30pm, 9:50pm)
+
+    * [The Debut](https://drafthouse.com/los-angeles/show/the-debut): Thu 12/31 (10:15am, 1:15pm, 4:15pm, 7:15pm), Fri 1/1 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Sat 1/2 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Sun 1/3 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm)
+
+    * [Werwulf](https://drafthouse.com/los-angeles/show/werwulf): Fri 1/1 (10:00am, 1:15pm, 4:30pm, 7:45pm, 10:00pm), Sat 1/2 (10:00am, 1:15pm, 4:30pm, 7:45pm, 9:40pm), Sun 1/3 (10:00am, 1:15pm, 4:30pm, 7:45pm, 9:40pm)
+
 ### Tue 12/22 12:16pm
 * New movies: Tangles, Tangles, Mystery Voyage
 
