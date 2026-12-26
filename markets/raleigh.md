@@ -1,6 +1,11 @@
 # raleigh
 
 ## Movie updates
+### Sat 12/26 3:45pm
+* New movies: Ferat Vampire
+
+
+
 ### Tue 12/22 4:51pm
 * New movies: Mystery Voyage
 
