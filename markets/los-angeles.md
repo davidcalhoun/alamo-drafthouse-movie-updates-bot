@@ -1,6 +1,11 @@
 # los-angeles
 
 ## Movie updates
+### Sat 12/26 3:30pm
+
+* New screenings: 
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Mon 12/28 (5:00pm)
+
 ### Tue 12/22 5:07pm
 
 * New screenings: 
