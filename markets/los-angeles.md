@@ -1,6 +1,16 @@
 # los-angeles
 
 ## Movie updates
+### Sun 12/27 1:58pm
+* New movies: Full Moon Rising: The Charles Band Story
+
+* New screenings: 
+    * [Drafthouse Recommends Nirvanna The Band The Show The Movie The Commentary Track](https://drafthouse.com/los-angeles/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track): Sat 1/9 (10:00pm), Thu 1/14 (4:00pm)
+
+    * [Full Moon Rising The Charles Band Story](https://drafthouse.com/los-angeles/show/full-moon-rising-the-charles-band-story): Tue 1/5 (4:20pm)
+
+    * [Terror Tuesday Pulse 2001](https://drafthouse.com/los-angeles/show/terror-tuesday-pulse-2001): Tue 1/12 (9:30pm)
+
 ### Sat 12/26 3:30pm
 
 * New screenings: 
