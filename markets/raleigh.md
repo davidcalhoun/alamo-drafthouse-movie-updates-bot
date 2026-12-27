@@ -1,6 +1,26 @@
 # raleigh
 
 ## Movie updates
+### Sun 12/27 2:36pm
+* New movies: Just Mercy, Ugly Cry, Tank Girl, Face/Off, Tales From the Crypt Marathon, Henry Fool, My Best Friend's Wedding
+
+* New screenings: 
+    * [Alamo Drafthouse Movie Book Club Just Mercy](https://drafthouse.com/raleigh/show/alamo-drafthouse-movie-book-club-just-mercy): Mon 1/18 (6:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Sun 12/27 (2:15pm)
+
+    * [Face Off](https://drafthouse.com/raleigh/show/face-off): Sun 2/7 (6:30pm)
+
+    * [Free Victory Screening Tales From The Crypt Marathon](https://drafthouse.com/raleigh/show/free-victory-screening-tales-from-the-crypt-marathon): Sat 1/23 (12:30pm)
+
+    * [Henry Fool](https://drafthouse.com/raleigh/show/henry-fool): Sat 2/27 (3:00pm)
+
+    * [My Best Friends Wedding](https://drafthouse.com/raleigh/show/my-best-friends-wedding): Mon 2/8 (6:30pm)
+
+    * [Ugly Cry](https://drafthouse.com/raleigh/show/ugly-cry): Thu 1/21 (7:00pm)
+
+    * [Weird Wednesday Tank Girl](https://drafthouse.com/raleigh/show/weird-wednesday-tank-girl): Wed 1/27 (9:30pm)
+
 ### Sat 12/26 3:45pm
 * New movies: Ferat Vampire
 
