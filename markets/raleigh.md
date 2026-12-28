@@ -1,6 +1,14 @@
 # raleigh
 
 ## Movie updates
+### Mon 12/28 11:17am
+* New movies: The Beekeeper 2
+
+* New screenings: 
+    * [Advance Screening The Beekeeper 2 Hdr By Barco Early Access](https://drafthouse.com/raleigh/show/advance-screening-the-beekeeper-2-hdr-by-barco-early-access): Sat 1/9 (7:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Mon 12/28 (10:00pm), Tue 12/29 (10:00pm)
+
 ### Sun 12/27 2:36pm
 * New movies: Just Mercy, Ugly Cry, Tank Girl, Face/Off, Tales From the Crypt Marathon, Henry Fool, My Best Friend's Wedding
 
