@@ -1,6 +1,43 @@
 # los-angeles
 
 ## Movie updates
+### Mon 12/28 12:39pm
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/los-angeles/show/avengers-doomsday): Fri 1/1 (1:45pm, 5:35pm), Sat 1/2 (1:45pm, 5:35pm), Sun 1/3 (1:45pm, 5:35pm), Mon 1/4 (11:40am, 1:20pm, 3:10pm, 5:10pm, 7:00pm, 9:15pm), Tue 1/5 (11:25am, 1:35pm, 3:10pm, 5:25pm, 7:00pm, 9:15pm), Wed 1/6 (11:40am, 1:20pm, 3:10pm, 5:10pm, 7:00pm, 9:15pm)
+
+    * [Best In Show](https://drafthouse.com/los-angeles/show/best-in-show): Sat 1/2 (1:35pm), Sun 1/3 (1:15pm), Mon 1/4 (4:15pm), Tue 1/5 (10:45am), Wed 1/6 (12:00pm)
+
+    * [Chronovisor](https://drafthouse.com/los-angeles/show/chronovisor): Sat 1/2 (10:10pm), Mon 1/4 (10:15pm), Tue 1/5 (10:00pm), Wed 1/6 (10:15pm)
+
+    * [Club Kid](https://drafthouse.com/los-angeles/show/club-kid): Fri 1/1 (9:25pm), Sat 1/2 (9:25pm), Sun 1/3 (10:35am), Mon 1/4 (12:00pm), Tue 1/5 (10:25am), Wed 1/6 (12:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/los-angeles/show/dune-part-three): Thu 12/31 (11:40am, 3:20pm), Fri 1/1 (2:20pm, 6:00pm), Sat 1/2 (2:50pm, 6:30pm), Sun 1/3 (3:00pm, 6:40pm), Mon 1/4 (11:20am, 3:00pm, 4:00pm, 6:40pm, 7:40pm, 9:00pm), Tue 1/5 (10:40am, 2:20pm, 3:20pm, 6:00pm, 9:30pm), Wed 1/6 (11:20am, 3:00pm, 4:20pm, 6:40pm, 8:45pm, 9:00pm)
+
+    * [Guest Selects Invasion Of The Body Snatchers 1978](https://drafthouse.com/los-angeles/show/guest-selects-invasion-of-the-body-snatchers-1978): Sun 1/3 (9:25pm), Wed 1/6 (2:45pm)
+
+    * [Jumanji Open World](https://drafthouse.com/los-angeles/show/jumanji-open-world): Mon 1/4 (11:45am, 3:00pm, 6:15pm, 9:30pm), Tue 1/5 (10:30am, 12:15pm, 3:30pm, 6:45pm, 10:00pm), Wed 1/6 (11:45am, 3:00pm, 6:15pm, 9:30pm)
+
+    * [Livestream Q A Artificial](https://drafthouse.com/los-angeles/show/livestream-q-a-artificial): Wed 1/6 (5:30pm)
+
+    * [Mr Irrelevant](https://drafthouse.com/los-angeles/show/mr-irrelevant): Mon 1/4 (11:50am, 3:10pm, 6:30pm, 9:50pm), Tue 1/5 (11:50am, 3:10pm, 6:30pm, 9:50pm), Wed 1/6 (11:50am, 3:10pm, 6:30pm, 9:50pm)
+
+    * [Perfect Blue](https://drafthouse.com/los-angeles/show/perfect-blue): Sat 1/2 (11:00am), Sun 1/3 (10:20pm), Mon 1/4 (1:40pm)
+
+    * [Streets Of Fire](https://drafthouse.com/los-angeles/show/streets-of-fire): Sun 1/3 (10:30am), Tue 1/5 (1:30pm), Wed 1/6 (10:40pm)
+
+    * [The Debut](https://drafthouse.com/los-angeles/show/the-debut): Mon 1/4 (12:00pm, 3:00pm, 6:00pm, 9:00pm), Tue 1/5 (10:15am, 1:15pm, 4:15pm, 7:15pm, 10:15pm), Wed 1/6 (12:00pm, 3:00pm, 6:00pm, 9:00pm)
+
+    * [The Hunger Games Sunrise On The Reaping](https://drafthouse.com/los-angeles/show/the-hunger-games-sunrise-on-the-reaping): Thu 12/31 (10:45am), Fri 1/1 (10:20am), Sat 1/2 (10:50am), Sun 1/3 (11:00am), Mon 1/4 (12:00pm), Tue 1/5 (11:20am), Wed 1/6 (12:20pm)
+
+    * [The Shining](https://drafthouse.com/los-angeles/show/the-shining): Thu 12/31 (2:45pm, 6:30pm)
+
+    * [The Warriors](https://drafthouse.com/los-angeles/show/the-warriors): Sat 1/2 (4:15pm), Tue 1/5 (7:15pm)
+
+    * [Werwulf](https://drafthouse.com/los-angeles/show/werwulf): Thu 12/31 (10:30am, 1:45pm, 5:00pm), Fri 1/1 (11:45am, 12:15pm, 3:00pm, 3:30pm, 6:15pm, 6:45pm, 10:00pm), Sat 1/2 (11:45am, 12:15pm, 3:00pm, 3:30pm, 6:15pm, 6:45pm, 10:00pm), Sun 1/3 (12:15pm, 1:45pm, 3:30pm, 5:00pm, 6:45pm, 8:15pm, 10:00pm), Mon 1/4 (11:00am, 1:00pm, 2:15pm, 3:30pm, 4:15pm, 6:45pm, 7:30pm, 10:00pm), Tue 1/5 (10:00am, 11:15am, 1:15pm, 1:45pm, 2:30pm, 4:30pm, 5:00pm, 7:45pm, 8:15pm, 9:40pm), Wed 1/6 (11:00am, 1:00pm, 2:15pm, 3:30pm, 4:15pm, 6:45pm, 7:30pm, 10:00pm)
+
+    * [When Harry Met Sally](https://drafthouse.com/los-angeles/show/when-harry-met-sally): Thu 12/31 (10:15am)
+
 ### Sun 12/27 1:58pm
 * New movies: Full Moon Rising: The Charles Band Story
 
