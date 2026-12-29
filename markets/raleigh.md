@@ -1,6 +1,35 @@
 # raleigh
 
 ## Movie updates
+### Tue 12/29 11:28am
+
+* New screenings: 
+    * [Avengers Doomsday](https://drafthouse.com/raleigh/show/avengers-doomsday): Fri 1/1 (10:30am, 11:00am, 12:00pm, 2:15pm, 3:50pm, 6:00pm, 7:45pm, 9:00pm), Sat 1/2 (10:30am, 2:00pm, 2:45pm, 3:45pm, 6:00pm, 7:45pm, 9:00pm), Sun 1/3 (10:30am, 11:00am, 2:00pm, 3:45pm, 6:00pm, 7:15pm, 9:00pm, 9:30pm), Mon 1/4 (12:00pm, 1:00pm, 2:35pm, 4:45pm, 5:15pm, 6:15pm, 8:45pm, 9:15pm, 10:00pm), Tue 1/5 (2:15pm, 2:30pm, 5:15pm, 6:15pm, 8:45pm, 10:00pm), Wed 1/6 (12:00pm, 2:15pm, 2:45pm, 2:45pm, 5:15pm, 6:00pm, 6:30pm, 9:15pm, 10:05pm)
+
+    * [Best In Show](https://drafthouse.com/raleigh/show/best-in-show): Mon 1/4 (1:30pm), Tue 1/5 (1:00pm)
+
+    * [Dire Duplicity](https://drafthouse.com/raleigh/show/dire-duplicity): Wed 1/6 (12:00pm)
+
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Fri 1/1 (10:00am, 12:15pm, 1:40pm, 2:40pm, 4:00pm, 5:15pm, 7:30pm, 9:45pm), Sat 1/2 (10:00am, 10:00am, 12:10pm, 1:40pm, 2:15pm, 4:00pm, 5:15pm, 7:30pm, 9:45pm), Sun 1/3 (10:00am, 11:30am, 12:25pm, 1:35pm, 2:15pm, 3:15pm, 5:15pm, 7:30pm, 9:45pm), Mon 1/4 (1:30pm, 2:05pm, 2:45pm, 4:05pm, 7:45pm, 9:00pm), Tue 1/5 (1:30pm, 2:05pm, 2:45pm, 3:35pm, 7:15pm, 9:00pm), Wed 1/6 (1:30pm, 1:30pm, 3:45pm, 5:15pm, 7:45pm, 9:00pm, 9:45pm)
+
+    * [Guest Selects Invasion Of The Body Snatchers 1978](https://drafthouse.com/raleigh/show/guest-selects-invasion-of-the-body-snatchers-1978): Sat 1/2 (11:15am), Mon 1/4 (11:00am), Tue 1/5 (11:00am), Wed 1/6 (11:30am)
+
+    * [Jumanji Open World](https://drafthouse.com/raleigh/show/jumanji-open-world): Fri 1/1 (9:15am, 12:30pm, 3:35pm, 6:15pm, 9:45pm), Sat 1/2 (9:15am, 12:30pm, 3:35pm, 6:00pm, 10:00pm), Sun 1/3 (9:15am, 10:45am, 12:30pm, 3:35pm, 6:00pm, 10:00pm), Mon 1/4 (11:00am, 2:30pm, 6:00pm, 9:15pm), Tue 1/5 (11:00am, 3:00pm, 6:15pm, 9:30pm), Wed 1/6 (11:00am, 11:30am, 2:35pm, 6:15pm, 9:30pm)
+
+    * [Mr Irrelevant](https://drafthouse.com/raleigh/show/mr-irrelevant): Fri 1/1 (9:00am, 11:30am, 3:05pm, 6:45pm, 10:00pm), Sat 1/2 (9:00am, 11:30am, 2:45pm, 6:45pm, 9:15pm), Sun 1/3 (9:00am, 12:15pm, 2:45pm, 6:45pm, 9:15pm), Mon 1/4 (12:30pm, 4:00pm, 7:15pm, 10:30pm), Tue 1/5 (12:30pm, 3:45pm, 7:00pm, 10:30pm), Wed 1/6 (12:30pm, 3:45pm, 7:00pm, 10:30pm)
+
+    * [Perfect Blue](https://drafthouse.com/raleigh/show/perfect-blue): Sat 1/2 (1:35pm), Sun 1/3 (10:00am), Mon 1/4 (12:00pm), Tue 1/5 (12:00pm), Wed 1/6 (11:00am)
+
+    * [Special Event Megalopolis New Years Day Celebration](https://drafthouse.com/raleigh/show/special-event-megalopolis-new-years-day-celebration): Fri 1/1 (11:30am)
+
+    * [The Angry Birds Movie 3](https://drafthouse.com/raleigh/show/the-angry-birds-movie-3): Fri 1/1 (9:00am, 11:45am, 2:30pm, 6:15pm, 9:00pm), Sat 1/2 (9:00am, 11:45am, 2:30pm, 6:30pm, 9:15pm), Sun 1/3 (9:00am, 11:45am, 2:30pm, 6:15pm, 9:00pm), Mon 1/4 (11:30am, 2:30pm, 6:15pm, 9:00pm), Tue 1/5 (11:30am, 12:00pm, 2:30pm, 6:15pm, 9:00pm), Wed 1/6 (12:30pm, 3:15pm, 6:00pm, 9:00pm)
+
+    * [The Debut](https://drafthouse.com/raleigh/show/the-debut): Fri 1/1 (9:45am), Sat 1/2 (10:15am, 1:10pm), Sun 1/3 (9:45am), Mon 1/4 (11:40am, 3:40pm, 6:30pm, 9:30pm), Tue 1/5 (1:00pm, 4:15pm, 7:15pm, 10:15pm), Wed 1/6 (1:00pm, 4:15pm, 7:15pm, 10:15pm)
+
+    * [The Warriors](https://drafthouse.com/raleigh/show/the-warriors): Tue 1/5 (12:00pm, 6:30pm)
+
+    * [Werwulf](https://drafthouse.com/raleigh/show/werwulf): Fri 1/1 (9:30am, 12:35pm, 3:45pm, 5:15pm, 7:00pm, 8:30pm, 10:15pm), Sat 1/2 (9:30am, 10:45am, 12:40pm, 3:45pm, 5:15pm, 7:00pm, 8:30pm, 10:15pm), Sun 1/3 (9:30am, 12:40pm, 3:45pm, 5:15pm, 7:00pm, 8:30pm, 10:15pm), Mon 1/4 (12:30pm, 3:45pm, 5:30pm, 7:00pm, 10:15pm), Tue 1/5 (12:30pm, 3:45pm, 5:30pm, 7:00pm, 10:15pm), Wed 1/6 (1:00pm, 4:30pm, 7:30pm, 10:35pm)
+
 ### Mon 12/28 11:17am
 * New movies: The Beekeeper 2
 
