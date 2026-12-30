@@ -1,6 +1,14 @@
 # los-angeles
 
 ## Movie updates
+### Wed 12/30 1:05am
+* New movies: Dinner with Friends 2025
+
+* New screenings: 
+    * [Dinner With Friends 2025](https://drafthouse.com/los-angeles/show/dinner-with-friends-2025): Thu 2/4 (7:30pm)
+
+    * [Live Q A Ugly Cry](https://drafthouse.com/los-angeles/show/live-q-a-ugly-cry): Sat 1/9 (7:00pm)
+
 ### Mon 12/28 12:39pm
 
 * New screenings: 
