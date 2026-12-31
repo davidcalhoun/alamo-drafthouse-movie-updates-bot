@@ -1,6 +1,11 @@
 # raleigh
 
 ## Movie updates
+### Wed 12/30 7:58pm
+
+* New screenings: 
+    * [Dune Part Three](https://drafthouse.com/raleigh/show/dune-part-three): Thu 12/31 (6:00pm)
+
 ### Tue 12/29 10:25pm
 
 * New screenings: 
